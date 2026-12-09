@@ -1,0 +1,10 @@
+Designator,Value,Layer,Reason,X (mm),Y (mm),Rotation
+MNT1,M2 3.5mm Pad,Top,MOUNTHOLE in footprint,-1.25,44.90,0
+MNT2,M2 3.5mm Pad,Top,MOUNTHOLE in footprint,43.75,44.90,0
+MNT3,M2 3.5mm Pad,Top,MOUNTHOLE in footprint,2.10,7.40,0
+MNT4,M2 3.5mm Pad,Top,MOUNTHOLE in footprint,46.40,7.40,0
+R7,NC/0R 5%,Bottom,NC/ in value,24.16,10.80,90
+R8,NC/0R 5%,Bottom,NC/ in value,23.32,10.80,90
+R9,NC/0R 5%,Bottom,NC/ in value,8.27,10.55,90
+R10,NC/0R 5%,Bottom,NC/ in value,7.41,10.55,90
+TP1,TEST_POINT_1MM,Bottom,TEST_POINT in footprint,17.73,16.03,180

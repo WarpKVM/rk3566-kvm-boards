@@ -1,0 +1,50 @@
+diff --git a/src/SDIO/driver_fw/driver/aic8800/Kconfig b/src/SDIO/driver_fw/driver/aic8800/Kconfig
+index 66c20f6..4ad563c 100644
+--- a/src/SDIO/driver_fw/driver/aic8800/Kconfig
++++ b/src/SDIO/driver_fw/driver/aic8800/Kconfig
+@@ -7,7 +7,7 @@ config AIC_WLAN_SUPPORT
+ config AIC_FW_PATH
+ 	depends on AIC_WLAN_SUPPORT
+ 	string "Firmware & config file path"
+-	default "/vendor/etc/firmware"
++	default "/lib/firmware/aic8800"
+ 	#default "/lib/firmware/aic8800_sdio"
+ 	help
+ 	  Path to the firmware & config file.
+diff --git a/src/SDIO/driver_fw/driver/aic8800/Makefile b/src/SDIO/driver_fw/driver/aic8800/Makefile
+index 6f02ee9..8b2205f 100644
+--- a/src/SDIO/driver_fw/driver/aic8800/Makefile
++++ b/src/SDIO/driver_fw/driver/aic8800/Makefile
+@@ -1,4 +1,4 @@
+-CONFIG_AIC8800_BTLPM_SUPPORT := m
++CONFIG_AIC8800_BTLPM_SUPPORT := n
+ CONFIG_AIC8800_WLAN_SUPPORT := m
+ CONFIG_AIC_WLAN_SUPPORT := m
+ 
+diff --git a/src/SDIO/driver_fw/driver/aic8800/aic8800_bsp/Makefile b/src/SDIO/driver_fw/driver/aic8800/aic8800_bsp/Makefile
+index ccc4efe..b70f7c7 100644
+--- a/src/SDIO/driver_fw/driver/aic8800/aic8800_bsp/Makefile
++++ b/src/SDIO/driver_fw/driver/aic8800/aic8800_bsp/Makefile
+@@ -1,6 +1,6 @@
+ CONFIG_SDIO_SUPPORT := y
+ CONFIG_SDIO_PWRCTRL := n
+-CONFIG_AIC_FW_PATH = "/vendor/etc/firmware"
++CONFIG_AIC_FW_PATH = "/lib/firmware/aic8800"
+ #CONFIG_AIC_FW_PATH = "/lib/firmware/aic8800D80"
+ export CONFIG_AIC_FW_PATH
+ ccflags-y += -DCONFIG_AIC_FW_PATH=\"$(CONFIG_AIC_FW_PATH)\"
+diff --git a/src/SDIO/driver_fw/driver/aic8800/aic8800_bsp/aic_bsp_driver.h b/src/SDIO/driver_fw/driver/aic8800/aic8800_bsp/aic_bsp_driver.h
+index df14e65..37d05d3 100644
+--- a/src/SDIO/driver_fw/driver/aic8800/aic8800_bsp/aic_bsp_driver.h
++++ b/src/SDIO/driver_fw/driver/aic8800/aic8800_bsp/aic_bsp_driver.h
+@@ -529,8 +529,8 @@ enum chip_rev {
+ #define AICBT_TXPWR_LVL_DEFAULT_8800d80x2 AICBT_TXPWR_LVL_8800d80x2
+ 
+ 
+-#define FEATURE_SDIO_CLOCK          50000000 // 0: default, other: target clock rate
+-#define FEATURE_SDIO_CLOCK_V3       150000000 // 0: default, other: target clock rate
++#define FEATURE_SDIO_CLOCK          0 // was 50000000; let the DTS cap rule // 0: default, other: target clock rate
++#define FEATURE_SDIO_CLOCK_V3       0 // was 150000000; let the DTS cap rule // 0: default, other: target clock rate
+ #define FEATURE_SDIO_PHASE          2        // 0: default, 2: 180°
+ 
+ struct aicbt_patch_table {

@@ -1,0 +1,27 @@
+diff --git a/arch/arm/dts/rk3566-rock-3c-u-boot.dtsi b/arch/arm/dts/rk3566-rock-3c-u-boot.dtsi
+index f4124aa4..be778c26 100644
+--- a/arch/arm/dts/rk3566-rock-3c-u-boot.dtsi
++++ b/arch/arm/dts/rk3566-rock-3c-u-boot.dtsi
+@@ -6,6 +6,8 @@
+ 	flash@0 {
+ 		bootph-pre-ram;
+ 		bootph-some-ram;
++		/* IO3/HOLD# carries C29 (100 nF); x4 reads corrupt bits 3 and 7 */
++		spi-rx-bus-width = <1>;
+ 	};
+ };
+ 
+@@ -16,3 +18,13 @@
+ 		};
+ 	};
+ };
++
++/*
++ * no PHY on the rock-3c GMAC1 pins. The rock-3c tree puts its PHY
++ * reset on GPIO3_C0, which is this board's front yellow LED; with gmac1
++ * disabled U-Boot leaves the pin alone. Ethernet is the RTL8363NB behind the
++ * (to-be-crossed) RGMII link and is Linux's business.
++ */
++&gmac1 {
++	status = "disabled";
++};

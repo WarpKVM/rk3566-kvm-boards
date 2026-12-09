@@ -1,0 +1,13 @@
+[Unit]
+Description=Attach AIC8800 Bluetooth controller on UART1 (patch loaded by the WiFi driver)
+After=multi-user.target
+Before=bluetooth.service
+
+[Service]
+Type=forking
+ExecStartPre=/bin/sleep 3
+ExecStart=/usr/bin/hciattach -s 1500000 /dev/ttyS1 any 1500000 flow
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

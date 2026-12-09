@@ -1,0 +1,20 @@
+diff --git a/drivers/clk/clk-rk808.c b/drivers/clk/clk-rk808.c
+index 25aa2147b..1538fec1d 100644
+--- a/drivers/clk/clk-rk808.c
++++ b/drivers/clk/clk-rk808.c
+@@ -201,6 +201,15 @@ static int rk808_clkout_probe(struct platform_device *pdev)
+ }
+ 
+ static const struct platform_device_id rk8xx_clk_id_table[] = {
++	/* mfd/rk808.c registers the child as "<variant>-clkout",
++	 * not "<variant>-clk"; without these the RK809 never provides its
++	 * 32 kHz clocks and mmc-pwrseq-simple defers forever. */
++	{ "rk805-clkout", 0 },
++	{ "rk808-clkout", 0 },
++	{ "rk809-clkout", 0 },
++	{ "rk816-clkout", 0 },
++	{ "rk817-clkout", 0 },
++	{ "rk818-clkout", 0 },
+ 	{ "rk805-clk", 0 },
+ 	{ "rk809-clk", 0 },
+ 	{ "rk816-clk", 0 },

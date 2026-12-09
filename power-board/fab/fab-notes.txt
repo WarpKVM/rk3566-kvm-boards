@@ -1,0 +1,78 @@
+RK3566 KVM power board RevA.2: fabrication info
+===============================================
+Board:        RK3566 KVM power board RevA.2 (gerbers 2026-11-23)
+Size:         83.0 x 49.7 mm
+Layers:       2
+Thickness:    0.8 mm +/-10% finished
+Components:   Bottom side only
+
+
+STACKUP
+-------
+#    Layer               Type     Material                    Thickness (mm)
+L1   Top                 Signal   Copper 1 oz (plated)        0.035
+     -                   Core     FR4                         ~0.73 (to suit 0.8 mm finished)
+L2   Bottom              Signal   Copper 1 oz (plated)        0.035
+
+Gerber layer mapping: copper_top = L1, copper_bottom = L2.
+
+
+IMPEDANCE REQUIREMENTS
+----------------------
+None. No controlled-impedance traces on this board.
+
+
+ISOLATION (PoE)
+---------------
+The board has a PoE primary side (cable pairs, PoE input and primary
+ground) isolated from the secondary side by transformer T1. Keep the
+copper gap between primary and secondary copper exactly as drawn. Do not
+add copper thieving, balancing copper or any other copper in the
+isolation gap on either layer.
+
+
+MATERIALS AND FINISH
+--------------------
+Laminate:        FR4, Tg >= 135 C
+Copper:          1 oz outer (finished)
+Surface finish:  ENIG, 1 u" gold minimum (IPC-4552)
+Soldermask:      Black, both sides
+Silkscreen:      White, both sides
+
+
+DRILL AND VIAS
+--------------
+Min via:         0.35 mm drill / 0.70 mm pad (256 vias)
+Via types:       Through-hole only, L1 to L2
+Via treatment:   Tented both sides (no soldermask openings over vias),
+                 not filled
+Min trace/space: 0.10 mm / 0.10 mm (0.10 mm necks at one fine-pitch IC;
+                 general routing 0.1524 mm)
+Mounting holes:  4 x 2.1 mm plated (3.5 mm pad)
+
+Type       Count   Size (mm)     Size (mil)   Use
+PTH            4   2.100           83         Mounting holes
+PTH            8   1.100           43         J2, J7 4-pin headers
+Slot PTH       6   0.60 x 1.80   24 x 71      J1, J5, J6 USB-C shell tabs
+Slot PTH       6   0.60 x 1.15   24 x 45      J1, J5, J6 USB-C shell tabs
+NPTH           6   0.600           24         J1, J5, J6 USB-C locating pegs
+VIA          256   0.350           14
+Total        286 holes (12 PTH + 12 plated slots + 6 NPTH + 256 vias)
+
+The drill file (drill_1_64.xln) holds plated and non-plated holes
+together, and the 0.6 mm tool carries both the plated slots and the
+non-plated USB-C pegs. The 6 round 0.6 mm holes at y = 5.13 mm (two per
+USB-C connector, 5.78 mm apart) must be drilled non-plated. The 12 routed
+0.6 mm slots are plated.
+
+
+FINE FEATURES
+-------------
+Smallest SMD pad:   0.25 x 0.35 mm (0201)
+
+
+QUALITY AND TEST
+----------------
+Fabrication:     IPC-6012 Class 2
+Electrical test: 100% (flying probe acceptable)
+Outline tol.:    +/-0.2 mm

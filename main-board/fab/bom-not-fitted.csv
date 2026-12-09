@@ -1,0 +1,86 @@
+Designator,Value,Footprint,JLCPCB Part #,MF,MP,EQUIV_OK,Reason
+C4,"NC/18pF 50V",CAP_0402,C1549,,,,NC/ in value
+C5,"NC/18pF 50V",CAP_0402,C1549,,,,NC/ in value
+C6,"NC/1pF 50V",CAP_0201,,,,Yes,NC/ in value
+C12,"NC/1pF 50V",CAP_0201,,,,Yes,NC/ in value
+C16,"NC/8.2pF 50V",CAP_0201,C67499,,,Yes,NC/ in value
+C33,"NC/1nF 25V",CAP_0201,,,,,NC/ in value
+C37,"NC/1nF 25V",CAP_0201,,,,,NC/ in value
+C40,"NC/1nF 25V",CAP_0201,,,,,NC/ in value
+C131,"NC/1nF 25V",CAP_0201,,,,,NC/ in value
+C174,"NC/22pF 50V",CAP_0402,C1555,,,,NC/ in value
+C175,"NC/22pF 50V",CAP_0402,C1555,,,,NC/ in value
+C192,"NC/10pF 50V",CAP_0201,,,,,NC/ in value
+C199,"NC/10pF 50V",CAP_0201,,,,,NC/ in value
+C217,"NC/1nF 25V",CAP_0201,,,,,NC/ in value
+C218,"NC/1nF 25V",CAP_0201,,,,,NC/ in value
+C219,"NC/1nF 25V",CAP_0201,,,,,NC/ in value
+C222,"NC/1nF 25V",CAP_0201,,,,,NC/ in value
+C223,"NC/1nF 25V",CAP_0201,,,,,NC/ in value
+C224,"NC/1nF 25V",CAP_0201,,,,,NC/ in value
+C259,"NC/8.2pF 50V",CAP_0201,C67499,,,Yes,NC/ in value
+C265,"NC/5.6pF 50V",CAP_0201,,,,,NC/ in value
+J5,"NC/",3PIN_POGO,,,,,NC/ in value
+L11,"NC/BCMF062P120T",BCMF062P120T,,,,,NC/ in value
+L12,"NC/BCMF062P120T",BCMF062P120T,,,,,NC/ in value
+L14,"NC/BCMF062P120T",BCMF062P120T,,,,,NC/ in value
+L17,"NC/BCMF062P120T",BCMF062P120T,,,,,NC/ in value
+L27,"NC/2.2uH 2.5A",IND_1.6X2MM,,,,,NC/ in value
+MNT1,"M2 3.5mm Pad",MOUNTHOLE_M2_3.5MM_PAD,,,,,MOUNTHOLE in footprint
+MNT2,"M2 3.5mm Pad",MOUNTHOLE_M2_3.5MM_PAD,,,,,MOUNTHOLE in footprint
+MNT3,"M2 3.5mm Pad",MOUNTHOLE_M2_3.5MM_PAD,,,,,MOUNTHOLE in footprint
+MNT4,"M2 3.5mm Pad",MOUNTHOLE_M2_3.5MM_PAD,,,,,MOUNTHOLE in footprint
+MNT5,"M2 3.5mm Pad",MOUNTHOLE_M2_3.5MM_PAD,,,,,MOUNTHOLE in footprint
+Q1,"NC/WPM2015-3/TR",SOT-23,C6562215,KUU,WPM2015-3/TR,,NC/ in value
+Q2,"NC/MMBT3904M",SOT-723,C47435897,GOODWORK,MMBT3904M,,NC/ in value
+R1,"NC/22Ω 5%",RES_0201,,,,,NC/ in value
+R2,"NC/10kΩ 5%",RES_0201,C138117,,,,NC/ in value
+R6,"NC/1M 5%",0201_RESISTOR,,,,,NC/ in value
+R9,"NC/0Ω 1%",RES_0402,C17168,,,,NC/ in value
+R19,"NC/4.7kΩ 1%",RES_0402,,,,,NC/ in value
+R27,"NC/0Ω 5%",RES_0201,,,,,NC/ in value
+R29,"NC/10kΩ 5%",RES_0201,C138117,,,,NC/ in value
+R31,"NC/10K 5%",0201_RESISTOR,,,,,NC/ in value
+R48,"NC/",0201_RESISTOR,,,,,NC/ in value
+R58,"NC/RES_0402",RES_0402,,,,,NC/ in value
+R78,"NC/",0201_RESISTOR,,,,,NC/ in value
+R85,"NC/",0201_RESISTOR,,,,,NC/ in value
+R88,"NC/",0201_RESISTOR,,,,,NC/ in value
+R92,"NC/100kΩ 5%",RES_0201,,,,,NC/ in value
+R95,"NC/",0201_RESISTOR,,,,,NC/ in value
+R98,"NC/0Ω 5%",RES_0201,,,,,NC/ in value
+R124,"NC/10kΩ 1%",RES_0201,C7467282,,,,NC/ in value
+R149,"NC/10K 5%",0201_RESISTOR,,,,,NC/ in value
+R154,"NC/10kΩ 5%",RES_0201,C138117,,,,NC/ in value
+R161,"NC/4.7kΩ 1%",RES_0402,,,,,NC/ in value
+R162,"NC/4.7kΩ 1%",RES_0402,,,,,NC/ in value
+R169,"NC/100kΩ 5%",RES_0201,,,,,NC/ in value
+R170,"NC/10K 5%",0201_RESISTOR,,,,,NC/ in value
+R174,"NC/0Ω 1%",RES_0402,C17168,,,,NC/ in value
+R175,"NC/100kΩ 5%",RES_0201,,,,,NC/ in value
+R187,"NC/10K 5%",0201_RESISTOR,,,,,NC/ in value
+R188,"NC/10K 5%",0201_RESISTOR,,,,,NC/ in value
+R197,"NC/0R 5%",0201_RESISTOR,,,,,NC/ in value
+R198,"NC/4.7K 5%",0201_RESISTOR,,,,,NC/ in value
+R227,"NC/4.7kΩ 1%",RES_0402,,,,,NC/ in value
+R231,"NC/4.7kΩ 1%",RES_0402,,,,,NC/ in value
+TP1,"TESTPOINT_0.6MM",TEST_POINT_0.6MM,,,,,TEST_POINT in footprint
+TP2,"TEST_POINT_1MM_0.5MM",TEST_POINT_0.5MM,,,,,TEST_POINT in footprint
+TP3,"TEST_POINT_1MM",TEST_POINT_1MM,,,,,TEST_POINT in footprint
+TP4,"TEST_POINT_1MM",TEST_POINT_1MM,,,,,TEST_POINT in footprint
+TP5,"TEST_POINT_1MM",TEST_POINT_1MM,,,,,TEST_POINT in footprint
+TP6,"TESTPOINT_0.6MM",TEST_POINT_0.6MM,,,,,TEST_POINT in footprint
+TP7,"TESTPOINT_0.6MM",TEST_POINT_0.6MM,,,,,TEST_POINT in footprint
+TP8,"TESTPOINT_0.5MM",TEST_POINT_0.5MM,,,,,TEST_POINT in footprint
+TP9,"TESTPOINT_0.5MM",TEST_POINT_0.5MM,,,,,TEST_POINT in footprint
+TP10,"TESTPOINT_0.6MM",TEST_POINT_0.6MM,,,,,TEST_POINT in footprint
+TP11,"TESTPOINT_0.5MM",TEST_POINT_0.5MM,,,,,TEST_POINT in footprint
+TP12,"TESTPOINT_0.6MM",TEST_POINT_0.6MM,,,,,TEST_POINT in footprint
+TP13,"TESTPOINT_0.5MM",TEST_POINT_0.5MM,,,,,TEST_POINT in footprint
+TP14,"TESTPOINT_0.5MM",TEST_POINT_0.5MM,,,,,TEST_POINT in footprint
+TP15,"TESTPOINT_0.6MM",TEST_POINT_0.6MM,,,,,TEST_POINT in footprint
+TP17,"TESTPOINT_0.6MM",TEST_POINT_0.6MM,,,,,TEST_POINT in footprint
+TP18,"TESTPOINT_0.6MM",TEST_POINT_0.6MM,,,,,TEST_POINT in footprint
+TP19,"1mm/0.5mm TH",TEST_POINT_TH_1MM_0.5MM_HOLE,,,,,TEST_POINT in footprint
+TP20,"1mm/0.5mm TH",TEST_POINT_TH_1MM_0.5MM_HOLE,,,,,TEST_POINT in footprint
+Y2,"NC/37.4MHz 12pF 10ppm",4-VDFN,,,,,NC/ in value

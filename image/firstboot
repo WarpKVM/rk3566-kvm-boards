@@ -1,0 +1,80 @@
+#!/bin/sh
+# First boot: runs as PID 1 (init=/usr/local/sbin/firstboot). Finishes the
+# Debian install that image/build.sh started on the host, configures the
+# board, removes itself from the kernel command line and reboots.
+export PATH=/usr/sbin:/usr/bin:/sbin:/bin
+mount -t proc proc /proc
+mount -t sysfs sys /sys
+mount -t devtmpfs dev /dev 2>/dev/null
+mount -o remount,rw /
+
+fail() { echo "firstboot: $*; dropping to a shell"; exec /bin/sh; }
+
+echo "firstboot: finishing the Debian install, this takes several minutes"
+if [ -x /debootstrap/debootstrap ]; then
+    /debootstrap/debootstrap --second-stage || fail "debootstrap second stage failed (log: /debootstrap/debootstrap.log)"
+fi
+
+# debootstrap unmounts /proc and /sys when it finishes; the rest needs them.
+mountpoint -q /proc || mount -t proc proc /proc
+mountpoint -q /sys || mount -t sysfs sys /sys
+
+echo "firstboot: configuring"
+REV=$(cat /etc/kvm-board-rev)
+
+echo rk3566-kvm > /etc/hostname
+printf '127.0.0.1\tlocalhost\n127.0.1.1\trk3566-kvm\n' > /etc/hosts
+echo "PARTUUID=524b3636-01  /  ext4  defaults,noatime  0  1" > /etc/fstab
+
+cat > /etc/network/interfaces <<'EOF'
+auto lo
+iface lo inet loopback
+
+# WiFi: add your network to /etc/wpa_supplicant/wpa_supplicant.conf, then: ifup wlan0
+allow-hotplug wlan0
+iface wlan0 inet dhcp
+    wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf
+EOF
+if [ "$REV" = revb ]; then
+    cat >> /etc/network/interfaces <<'EOF'
+
+# Wired: the switch's two copper ports (DSA), RevB only.
+allow-hotplug eth0
+iface eth0 inet manual
+allow-hotplug lan1
+iface lan1 inet dhcp
+allow-hotplug lan2
+iface lan2 inet dhcp
+EOF
+fi
+
+mkdir -p /etc/wpa_supplicant
+cat > /etc/wpa_supplicant/wpa_supplicant.conf <<'EOF'
+ctrl_interface=DIR=/run/wpa_supplicant GROUP=netdev
+update_config=1
+# From the serial console:
+#   wpa_passphrase 'YourSSID' 'YourPassphrase' >> /etc/wpa_supplicant/wpa_supplicant.conf
+#   ifup wlan0
+EOF
+chmod 600 /etc/wpa_supplicant/wpa_supplicant.conf
+
+# Default login root / rk3566, which must be changed at the first login.
+echo root:rk3566 | chpasswd
+chage -d 0 root
+sed -i 's/^#\?PermitRootLogin.*/PermitRootLogin yes/' /etc/ssh/sshd_config
+
+# Each board makes its own SSH host keys.
+rm -f /etc/ssh/ssh_host_*
+ssh-keygen -A
+
+systemctl enable ssh serial-getty@ttyS2.service aic-bt-attach.service $(cat /etc/kvm-board-services)
+apt-get clean
+rm -f /etc/kvm-board-services
+
+sed -i 's| init=/usr/local/sbin/firstboot||' /boot/extlinux/extlinux.conf
+rm -f /usr/local/sbin/firstboot
+echo "firstboot: done, rebooting"
+sync
+mount -o remount,ro /
+echo b > /proc/sysrq-trigger
+reboot -f

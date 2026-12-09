@@ -1,0 +1,86 @@
+Designator,Value,Layer,Reason,X (mm),Y (mm),Rotation
+C4,NC/18pF 50V,Bottom,NC/ in value,0.81,41.06,90
+C5,NC/18pF 50V,Bottom,NC/ in value,3.13,42.94,180
+C6,NC/1pF 50V,Top,NC/ in value,6.02,44.17,90
+C12,NC/1pF 50V,Top,NC/ in value,7.77,44.21,45
+C16,NC/8.2pF 50V,Top,NC/ in value,52.50,26.00,0
+C33,NC/1nF 25V,Top,NC/ in value,25.42,25.02,270
+C37,NC/1nF 25V,Top,NC/ in value,24.75,26.93,90
+C40,NC/1nF 25V,Top,NC/ in value,24.15,24.84,180
+C131,NC/1nF 25V,Top,NC/ in value,23.38,25.13,270
+C174,NC/22pF 50V,Top,NC/ in value,50.50,47.75,180
+C175,NC/22pF 50V,Top,NC/ in value,52.63,47.75,0
+C192,NC/10pF 50V,Bottom,NC/ in value,57.38,13.00,270
+C199,NC/10pF 50V,Bottom,NC/ in value,56.13,13.00,270
+C217,NC/1nF 25V,Top,NC/ in value,33.25,29.88,0
+C218,NC/1nF 25V,Top,NC/ in value,33.93,30.69,135
+C219,NC/1nF 25V,Top,NC/ in value,23.06,45.44,180
+C222,NC/1nF 25V,Top,NC/ in value,40.00,44.63,180
+C223,NC/1nF 25V,Top,NC/ in value,41.25,45.63,90
+C224,NC/1nF 25V,Top,NC/ in value,44.13,46.38,0
+C259,NC/8.2pF 50V,Top,NC/ in value,42.13,27.25,180
+C265,NC/5.6pF 50V,Bottom,NC/ in value,17.25,31.25,0
+J5,NC/,Top,NC/ in value,42.75,1.63,180
+L11,NC/BCMF062P120T,Bottom,NC/ in value,54.00,13.00,270
+L12,NC/BCMF062P120T,Bottom,NC/ in value,52.50,13.00,270
+L14,NC/BCMF062P120T,Bottom,NC/ in value,51.00,13.00,270
+L17,NC/BCMF062P120T,Bottom,NC/ in value,49.50,13.00,270
+L27,NC/2.2uH 2.5A,Top,NC/ in value,8.53,27.81,135
+MNT1,M2 3.5mm Pad,Top,MOUNTHOLE in footprint,19.35,6.90,0
+MNT2,M2 3.5mm Pad,Top,MOUNTHOLE in footprint,16.00,44.40,90
+MNT3,M2 3.5mm Pad,Top,MOUNTHOLE in footprint,41.50,6.90,0
+MNT4,M2 3.5mm Pad,Top,MOUNTHOLE in footprint,61.00,44.40,0
+MNT5,M2 3.5mm Pad,Top,MOUNTHOLE in footprint,63.65,6.90,0
+Q1,NC/WPM2015-3/TR,Bottom,NC/ in value,9.50,39.88,180
+Q2,NC/MMBT3904M,Bottom,NC/ in value,16.75,37.25,270
+R1,NC/22Ω 5%,Bottom,NC/ in value,15.25,37.75,270
+R2,NC/10kΩ 5%,Bottom,NC/ in value,15.25,36.75,270
+R6,NC/1M 5%,Top,NC/ in value,61.13,20.00,180
+R9,NC/0Ω 1%,Bottom,NC/ in value,0.81,39.13,270
+R19,NC/4.7kΩ 1%,Bottom,NC/ in value,56.88,25.63,270
+R27,NC/0Ω 5%,Top,NC/ in value,60.63,10.50,90
+R29,NC/10kΩ 5%,Top,NC/ in value,15.60,30.96,225
+R31,NC/10K 5%,Top,NC/ in value,15.02,31.61,45
+R48,NC/,Bottom,NC/ in value,48.88,41.38,0
+R58,NC/RES_0402,Top,NC/ in value,19.88,21.56,180
+R78,NC/,Bottom,NC/ in value,71.50,20.13,90
+R85,NC/,Top,NC/ in value,23.50,19.63,180
+R88,NC/,Top,NC/ in value,40.00,43.88,180
+R92,NC/100kΩ 5%,Top,NC/ in value,9.50,23.63,270
+R95,NC/,Bottom,NC/ in value,73.25,20.13,270
+R98,NC/0Ω 5%,Bottom,NC/ in value,48.50,36.38,270
+R124,NC/10kΩ 1%,Bottom,NC/ in value,49.13,36.38,90
+R149,NC/10K 5%,Top,NC/ in value,52.88,21.63,0
+R154,NC/10kΩ 5%,Bottom,NC/ in value,12.75,39.50,90
+R161,NC/4.7kΩ 1%,Bottom,NC/ in value,58.50,25.63,270
+R162,NC/4.7kΩ 1%,Bottom,NC/ in value,60.88,25.63,270
+R169,NC/100kΩ 5%,Top,NC/ in value,2.04,35.11,90
+R170,NC/10K 5%,Bottom,NC/ in value,11.63,44.75,90
+R174,NC/0Ω 1%,Bottom,NC/ in value,45.25,43.88,180
+R175,NC/100kΩ 5%,Bottom,NC/ in value,5.75,43.38,270
+R187,NC/10K 5%,Bottom,NC/ in value,11.88,40.75,270
+R188,NC/10K 5%,Bottom,NC/ in value,12.75,40.75,90
+R197,NC/0R 5%,Top,NC/ in value,16.88,33.13,180
+R198,NC/4.7K 5%,Top,NC/ in value,58.75,31.63,90
+R227,NC/4.7kΩ 1%,Bottom,NC/ in value,62.38,23.50,270
+R231,NC/4.7kΩ 1%,Bottom,NC/ in value,59.63,23.50,270
+TP1,TESTPOINT_0.6MM,Top,TEST_POINT in footprint,23.25,22.59,180
+TP2,TEST_POINT_1MM_0.5MM,Top,TEST_POINT in footprint,42.73,19.60,270
+TP3,TEST_POINT_1MM,Top,TEST_POINT in footprint,50.63,22.63,180
+TP4,TEST_POINT_1MM,Top,TEST_POINT in footprint,52.00,22.63,180
+TP5,TEST_POINT_1MM,Top,TEST_POINT in footprint,53.38,22.63,180
+TP6,TESTPOINT_0.6MM,Top,TEST_POINT in footprint,24.72,22.34,180
+TP7,TESTPOINT_0.6MM,Bottom,TEST_POINT in footprint,21.88,27.88,180
+TP8,TESTPOINT_0.5MM,Top,TEST_POINT in footprint,28.06,19.80,90
+TP9,TESTPOINT_0.5MM,Top,TEST_POINT in footprint,38.85,23.45,0
+TP10,TESTPOINT_0.6MM,Top,TEST_POINT in footprint,22.75,26.75,0
+TP11,TESTPOINT_0.5MM,Top,TEST_POINT in footprint,43.88,25.50,0
+TP12,TESTPOINT_0.6MM,Bottom,TEST_POINT in footprint,19.50,26.13,180
+TP13,TESTPOINT_0.5MM,Top,TEST_POINT in footprint,21.25,22.00,90
+TP14,TESTPOINT_0.5MM,Top,TEST_POINT in footprint,22.00,22.00,180
+TP15,TESTPOINT_0.6MM,Bottom,TEST_POINT in footprint,20.63,26.75,180
+TP17,TESTPOINT_0.6MM,Bottom,TEST_POINT in footprint,19.00,24.50,180
+TP18,TESTPOINT_0.6MM,Bottom,TEST_POINT in footprint,19.25,29.38,180
+TP19,1mm/0.5mm TH,Top,TEST_POINT in footprint,22.13,29.00,0
+TP20,1mm/0.5mm TH,Top,TEST_POINT in footprint,3.24,31.62,0
+Y2,NC/37.4MHz 12pF 10ppm,Bottom,NC/ in value,3.13,40.38,0

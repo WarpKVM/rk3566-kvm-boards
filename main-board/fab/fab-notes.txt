@@ -1,0 +1,122 @@
+RK3566 KVM main board RevB: fabrication info
+============================================
+Board:        RK3566 KVM main board RevB (design v22, 2026-12-08)
+Size:         83.0 x 49.7 mm
+Layers:       8
+Thickness:    1.64 mm +/-10% finished (nominal 1.636 mm before soldermask)
+Stackup:      JLC081611-3313
+Components:   Both sides
+
+
+STACKUP (JLC081611-3313)
+-------------------------
+#    Layer               Type     Material                    Thickness (mm)   Er
+L1   Top                 Signal   Copper 1 oz (plated)        0.035            -
+     -                   Prepreg  1 x 3313 (RC 57%)           0.092            4.1
+L2   GND1                Plane    Copper                      0.030            -
+     -                   Core     0.13 mm core                0.130            4.17
+L3   Signal              Signal   Copper                      0.030            -
+     -                   Prepreg  2 x 7628 (RC 49%)           0.406 (2x0.203)  4.4
+L4   GND / Power         Plane    Copper                      0.030            -
+     -                   Core     0.13 mm core                0.130            4.17
+L5   GND / Power         Plane    Copper                      0.030            -
+     -                   Prepreg  2 x 7628 (RC 49%)           0.406 (2x0.203)  4.4
+L6   Signal              Signal   Copper                      0.030            -
+     -                   Core     0.13 mm core                0.130            4.17
+L7   GND2                Plane    Copper                      0.030            -
+     -                   Prepreg  1 x 3313 (RC 57%)           0.092            4.1
+L8   Bottom              Signal   Copper 1 oz (plated)        0.035            -
+                                  Total (before soldermask)   1.636
+
+L2 and L7 are solid ground planes. L3 and L6 are signal layers with ground
+pour and small power islands. L4 and L5 are ground pours with power
+islands. L3 and L6 are 0.13 mm from L2 / L7, which dominate their impedance.
+
+Gerber layer mapping: copper_l1 = L1 (Top) ... copper_l8 = L8 (Bottom).
+
+Soldermask: ~0.030 mm (1.2 mil) over laminate, ~0.015 mm (0.6 mil) over
+traces, Er 3.8.
+
+
+IMPEDANCE REQUIREMENTS
+----------------------
+ID  Target                 Layer     Reference plane(s)     Width / Gap / to copper (mm)   Tol.     Nets
+Z1  50 ohm single-ended    L1 / L8   L2 / L7                0.1427                         +/-10%   DDR3, RGMII, SDIO (WiFi), BT, FSPI, microSD
+Z2  50 ohm single-ended    L3 / L6   L2+L4 / L5+L7          0.1605                         +/-10%   DDR3, SDIO (WiFi), RGMII
+Z3  100 ohm diff coplanar  L1 / L8   L2 / L7 + coplanar GND 0.1019 / 0.1582 / 0.2032       +/-10%   HDMI RX/TX (+/-5%), MIPI CSI, DDR3 CK/DQS
+Z4  100 ohm diff coplanar  L3        L2+L4 + coplanar GND   0.1087 / 0.1582 / 0.2032       +/-10%   DDR3 CK
+Z5  100 ohm differential   L1 / L8   L2 / L7                0.1019 / 0.1500                +/-10%   Ethernet MDI (P1, P3)
+Z6  100 ohm differential   L6        L5+L7                  0.1087 / 0.1500                +/-10%   Ethernet MDI (P3)
+Z7  90 ohm differential    L1 / L8   L2 / L7                0.1466 / 0.2032                +/-10%   USB 2.0
+
+
+MATERIALS AND FINISH
+--------------------
+Laminate:        FR4, Tg >= 170 C (IPC-4101/126 or /129 or equivalent)
+                 e.g. Nan Ya NP-175F, ITEQ IT-180A, Shengyi S1000-2M
+                 Tg 155 C only if the fabricator confirms the laminate suits
+                 0.15 mm filled vias at ~11:1 aspect ratio and two lead-free
+                 reflows, and supplies Td, T260, T288 and Z-axis CTE data.
+Copper:          1 oz outer (finished), 30 um inner
+Surface finish:  ENIG, 1 u" gold minimum (IPC-4552)
+Soldermask:      Black, both sides
+Silkscreen:      White, both sides
+
+
+DRILL AND VIAS
+--------------
+Min via:         0.15 mm drill / 0.28-0.30 mm pad (367 vias)
+Via types:       Through-hole only, L1 to L8
+Via fill:        IPC-4761 Type VII - epoxy filled and capped (planarized),
+                 all vias, including via-in-pad (462 vias in pads, mostly
+                 under BGAs)
+Aspect ratio:    ~11:1 (1.64 mm board, 0.15 mm hole)
+Min trace/space: 0.09 mm / 0.09 mm (narrowest routed trace 0.09 mm)
+Mounting holes:  5 x 2.1 mm plated (3.5 mm pad)
+
+Type    Count   Size (mm)     Size (mil)   Use
+NPTH        4   3.200          126         J2, J9 RJ45 locating posts
+PTH         5   2.100           83         Mounting holes MNT1-MNT5
+PTH         8   1.100           43         J3, J8 4-pin headers
+NPTH        2   1.050           41         J10 microSD pegs
+PTH         8   1.020           40         J2, J9 RJ45 pins
+PTH        28   0.900           35         J2, J9 RJ45 pins
+NPTH        2   0.900           35         S5 button pegs
+PTH         4   0.800           31         J2, J9 RJ45 pins
+PTH         4   0.700           28         J4, J7 HDMI shell
+PTH         5   0.500           20         J5 pogo pads, TP19, TP20
+VIA         4   0.350           14
+VIA        61   0.300           12
+VIA       220   0.250           10
+VIA       813   0.200            8
+VIA       367   0.150            6
+Total    1535 holes (62 PTH + 8 NPTH + 1465 vias)
+
+The drill file (drill_1_64.xln) holds plated and non-plated holes
+together. The 8 NPTH holes above (3.2 mm at J2/J9, 1.05 mm at J10,
+0.9 mm at S5) must be drilled non-plated.
+
+
+FINE FEATURES
+-------------
+Smallest BGA pad:   0.22 mm (U1 RK3566, 565 balls, 0.65 mm pitch, 0.40 mm
+                    min ball spacing in staggered rows; 0.22 / 0.25 mm pads)
+Other BGA pads:     0.30 mm (U16 RK628H, 0.65 mm pitch);
+                    0.43 mm (U18, U19 DDR3, 0.8 mm pitch)
+Smallest SMD pad:   0.196 x 0.723 mm (U15 RK809 QFN, 0.35 mm pitch)
+
+
+QUALITY AND TEST
+----------------
+Fabrication:     IPC-6012 Class 2
+Electrical test: 100% (flying probe acceptable) + 4-wire Kelvin via test
+Outline tol.:    +/-0.2 mm
+
+
+FABRICATOR NOTES
+----------------
+- Fabricator may adjust dielectric thicknesses and trace widths to meet
+  impedance tolerance and finished thickness. Submit stackup for approval
+  before fabrication.
+- L2 and L7 must remain solid ground planes directly adjacent to the
+  outer layers.

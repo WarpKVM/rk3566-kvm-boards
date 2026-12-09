@@ -1,0 +1,12 @@
+[Unit]
+Description=RTL8363NB switch LED polarity (active-high LED drivers) via bit-banged MDIO
+After=multi-user.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/rtlmdio.py write 1b0e 0006
+ExecStart=/usr/local/sbin/rtlmdio.py write 1b24 0606
+ExecStart=/usr/local/sbin/rtlmdio.py write 1b25 0006
+
+[Install]
+WantedBy=multi-user.target

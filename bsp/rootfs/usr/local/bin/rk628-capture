@@ -1,0 +1,60 @@
+#!/bin/bash
+# HDMI capture through the RK628H, the plain way.
+#
+#   rk628-capture info              what the source is sending
+#   rk628-capture frames [N]        capture N frames (default 300) and report the rate
+#   rk628-capture still [FILE]      one raw NV16 frame (default /tmp/frame.nv16)
+#   rk628-capture audio [SECONDS]   HDMI audio to /tmp/hdmi-in.wav (default 5 s)
+#   rk628-capture stream [PORT]     MJPEG over TCP on PORT (default 8080), software encoded, 720p
+#
+# The capture node needs its format set before buffers are requested, which
+# every command here does.
+set -euo pipefail
+
+video_dev() {
+    v4l2-ctl --list-devices 2>/dev/null | awk '/rkcif/ {getline; print $1; exit}'
+}
+subdev() {
+    for d in /dev/v4l-subdev*; do
+        v4l2-ctl -d "$d" --query-dv-timings >/dev/null 2>&1 && { echo "$d"; return; }
+    done
+}
+
+V=$(video_dev); [ -n "$V" ] || { echo "no rkcif capture node: check dmesg | grep -iE 'rk628|rkcif'"; exit 1; }
+S=$(subdev)
+W=1920; H=1080
+if [ -n "$S" ]; then
+    W=$(v4l2-ctl -d "$S" --query-dv-timings | awk '/Active width/ {print $3}')
+    H=$(v4l2-ctl -d "$S" --query-dv-timings | awk '/Active height/ {print $3}')
+fi
+fmt() { v4l2-ctl -d "$V" --set-fmt-video=width="$W",height="$H",pixelformat=NV16; }
+
+case "${1:-info}" in
+info)
+    echo "capture node: $V"
+    if [ -n "$S" ]; then v4l2-ctl -d "$S" --query-dv-timings; else echo "no source detected"; fi
+    ;;
+frames)
+    fmt; v4l2-ctl -d "$V" --stream-mmap --stream-count="${2:-300}"
+    ;;
+still)
+    fmt; v4l2-ctl -d "$V" --stream-mmap --stream-count=1 --stream-to="${2:-/tmp/frame.nv16}"
+    echo "${W}x${H} NV16 written to ${2:-/tmp/frame.nv16}"
+    ;;
+audio)
+    arecord -D hw:rockchiprk628hd,0 -f S16_LE -r 48000 -c 2 -d "${2:-5}" /tmp/hdmi-in.wav
+    ;;
+stream)
+    fmt
+    echo "MJPEG on port ${2:-8080}; view it with: ffplay -f mpjpeg tcp://<board>:${2:-8080}"
+    gst-launch-1.0 -q v4l2src device="$V" io-mode=mmap \
+        ! "video/x-raw,format=NV16,width=$W,height=$H" \
+        ! videoscale ! "video/x-raw,width=1280,height=720" \
+        ! videoconvert ! jpegenc quality=70 \
+        ! multipartmux boundary=frame \
+        ! tcpserversink host=0.0.0.0 port="${2:-8080}"
+    ;;
+*)
+    sed -n '2,10p' "$0"; exit 1
+    ;;
+esac

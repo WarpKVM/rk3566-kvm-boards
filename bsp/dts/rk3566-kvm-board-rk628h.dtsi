@@ -1,0 +1,220 @@
+// SPDX-License-Identifier: (GPL-2.0+ OR MIT)
+/*
+ * RK628 HDMI to MIPI CSI-2 capture path on the RK3566 KVM board.
+ *
+ *   RK628 --I2C1@0x50--> control
+ *         --4-lane CSI--> csi2_dphy0 -> mipi_csi2 -> rkcif_mipi_lvds
+ *
+ * Pins below are the board's real assignments, taken from
+ * "RK3566 SoC GPIO pin assignments.xlsx" and cross-checked against
+ * rk3568-pinctrl.dtsi. The placeholder guard is gone.
+ *
+ * NAMING: an RK628H is fitted (confirmed). The pin sheet's RK628D_INTN /
+ * RK628D_RSTN net names are legacy labels from an earlier revision and can
+ * be ignored. The device tree would be identical either way, since the
+ * driver auto-detects from GRF_SOC_VERSION at 0x200 and picks its RX PHY
+ * path accordingly, but the expected RESULTS differ a lot: on H, 297 MHz
+ * TMDS locks cold on the first try with zero alignment failures, and the
+ * D-only sync-width repair patch does not apply. Sanity check at gate 8 is
+ * that GRF_SOC_VERSION reads 0x20230321, not the D's 0x20200326.
+ *
+ * MIPI CSI RX confirmed from the schematic: four data lanes plus the clock
+ * lane are all routed (D0P/N at AP18/AR18, D1P/N at AR17/AP17, D2P/N at
+ * AP15/AR15, D3P/N at AR14/AP14, CLK0P/N at 1V9/1U9). That is what makes
+ * full-mode csi2_dphy0 and data-lanes = <1 2 3 4> correct below. These are
+ * dedicated MIPI balls rather than muxed GPIO, which is why they never
+ * appeared in the GPIO pin sheet.
+ *
+ * Not a copy of the RK3576 version of this file. The
+ * RK3576 file routes through mipi1_csi2 -> rkcif_mipi_lvds1, and neither
+ * label exists on RK356x. rk356x.dtsi defines exactly one of each:
+ *
+ *   RK3576                          RK3566
+ *   csi2_dphy0_hw, csi2_dphy1_hw    csi2_dphy_hw     (one, @fe870000)
+ *   mipi0_csi2, mipi1_csi2          mipi_csi2        (one)
+ *   rkcif_mipi_lvds1                rkcif_mipi_lvds
+ *
+ * csi2_dphy0 is full mode and takes all four lanes. It is mutually
+ * exclusive with csi2_dphy1/csi2_dphy2, the two-lane split-mode pair.
+ *
+ * Single 4-lane port, per pin sheet: no multi-dev-info node. That property
+ * sets dual_mipi_use in the driver and must stay absent unless the board
+ * routes both RK628 CSI ports.
+ */
+
+&csi2_dphy_hw {
+	status = "okay";
+};
+
+&csi2_dphy0 {
+	status = "okay";
+
+	ports {
+		#address-cells = <1>;
+		#size-cells = <0>;
+
+		port@0 {
+			reg = <0>;
+			#address-cells = <1>;
+			#size-cells = <0>;
+
+			hdmi_mipi_in: endpoint@1 {
+				reg = <1>;
+				remote-endpoint = <&hdmiin_out>;
+				data-lanes = <1 2 3 4>;
+			};
+		};
+
+		port@1 {
+			reg = <1>;
+			#address-cells = <1>;
+			#size-cells = <0>;
+
+			csidphy0_out: endpoint@0 {
+				reg = <0>;
+				remote-endpoint = <&mipi_csi2_input>;
+			};
+		};
+	};
+};
+
+/*
+ * I2C1. The pin sheet's net names are TWI2-SCK-PI / TWI2-SDA-PI, which is
+ * vendor-legacy naming and does not mean I2C2: GPIO0_B3/B4 at function 1
+ * is i2c1_xfer in rk3568-pinctrl.dtsi. The sheet's own Function column
+ * agrees ("I2C1"). There is only one pinmux variant for i2c1, so the group
+ * is plain i2c1_xfer with no mN suffix.
+ */
+&i2c1 {
+	status = "okay";
+	clock-frequency = <400000>;
+	pinctrl-names = "default";
+	pinctrl-0 = <&i2c1_xfer>;
+
+	rk628_csi: rk628_csi@50 {
+		reg = <0x50>;
+		compatible = "rockchip,rk628-csi-v4l2";
+		status = "okay";
+		pinctrl-names = "default";
+		pinctrl-0 = <&rk628_hdmiin_pin>;
+
+		/* RK628D_INTN, GPIO0_B5, active low per the pin sheet */
+		interrupt-parent = <&gpio0>;
+		interrupts = <RK_PB5 IRQ_TYPE_LEVEL_HIGH>;
+
+		/*
+		 * No enable-gpios. The pin sheet has no power-enable net for
+		 * the bridge, and the property is optional in the driver
+		 * (devm_gpiod_get_optional in rk628_csi_v4l2.c), so omitting
+		 * it is correct rather than merely tolerated.
+		 */
+
+		/* RK628D_RSTN, GPIO0_C5, active low */
+		reset-gpios = <&gpio0 RK_PC5 GPIO_ACTIVE_LOW>;
+
+		/*
+		 * HDMI_DET, GPIO0_A6, "HDMI IN/RX Port Power Detect, ACTIVE
+		 * LOW" per the pin sheet. Informational only: the driver
+		 * treats TMDS clock activity as the real presence signal,
+		 * because some cables omit HDMI pin 18 entirely.
+		 */
+		plugin-det-gpios = <&gpio0 RK_PA6 GPIO_ACTIVE_LOW>;
+
+		/*
+		 * REQUIRED for refresh rates above 60 Hz. Without it, 1080p120
+		 * produces a continuous stream of rkcif "size err" and captures
+		 * almost no frames even with a patched driver. 1080p60 and 4K30
+		 * work either way, which makes the omission very easy to miss.
+		 * This one property was the entire difference between Firefly's
+		 * stock DTB and a working high-refresh one.
+		 */
+		continues-clk = <1>;
+
+		/*
+		 * HDMI-in audio over I2S3. Without this the driver's audio
+		 * re-initialisation (rk628_hdmirx_audio_setup) leaves the I2S
+		 * data lanes muted (AUD_SAO_CTRL data-enable bits 0xF) and the
+		 * only un-mute runs at video stream start, so the capture card
+		 * records digital silence after any audio re-sync. Verified on
+		 * the board 2026-09-06: clearing those bits by hand produced
+		 * real audio at once. Same setting the Firefly RK628H build used.
+		 */
+		i2s-enable-default;
+
+		rockchip,camera-module-index = <0>;
+		rockchip,camera-module-facing = "back";
+		rockchip,camera-module-name = "HDMI-MIPI";
+		rockchip,camera-module-lens-name = "RK628-CSI";
+
+		port {
+			hdmiin_out: endpoint {
+				remote-endpoint = <&hdmi_mipi_in>;
+				data-lanes = <1 2 3 4>;
+			};
+		};
+	};
+};
+
+&mipi_csi2 {
+	status = "okay";
+
+	ports {
+		#address-cells = <1>;
+		#size-cells = <0>;
+
+		port@0 {
+			reg = <0>;
+			#address-cells = <1>;
+			#size-cells = <0>;
+
+			mipi_csi2_input: endpoint@1 {
+				reg = <1>;
+				remote-endpoint = <&csidphy0_out>;
+				data-lanes = <1 2 3 4>;
+			};
+		};
+
+		port@1 {
+			reg = <1>;
+			#address-cells = <1>;
+			#size-cells = <0>;
+
+			mipi_csi2_output: endpoint@0 {
+				reg = <0>;
+				remote-endpoint = <&cif_mipi_in>;
+			};
+		};
+	};
+};
+
+&rkcif {
+	status = "okay";
+};
+
+&rkcif_mmu {
+	status = "okay";
+};
+
+&rkcif_mipi_lvds {
+	status = "okay";
+
+	port {
+		cif_mipi_in: endpoint {
+			remote-endpoint = <&mipi_csi2_output>;
+		};
+	};
+};
+
+&pinctrl {
+	hdmiin {
+		rk628_hdmiin_pin: rk628-hdmiin-pin {
+			rockchip,pins =
+				/* RK628D_RSTN, GPIO0_C5 */
+				<0 RK_PC5 RK_FUNC_GPIO &pcfg_pull_none>,
+				/* HDMI_DET, GPIO0_A6 */
+				<0 RK_PA6 RK_FUNC_GPIO &pcfg_pull_up>,
+				/* RK628D_INTN, GPIO0_B5 */
+				<0 RK_PB5 RK_FUNC_GPIO &pcfg_pull_none>;
+		};
+	};
+};

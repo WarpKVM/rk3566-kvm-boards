@@ -1,0 +1,23 @@
+{
+    "Header": {
+        "Comment": "All values are metric (mm)",
+        "CreationDate": "2026-11-23T19:19:35Z",
+        "GenerationSoftware": {
+            "Application": "Fusion Electronics",
+            "Vendor": "Autodesk",
+            "Version": "9.7.0"
+        },
+        "Part": "Single"
+    },
+    "Overall": {
+        "BoardThickness": 1.7268,
+        "LayerNumber": 8,
+        "Name": {
+            "ProjectId": "RK3566 KVM board RevB"
+        },
+        "Size": {
+            "X": 83,
+            "Y": 49.7
+        }
+    }
+}

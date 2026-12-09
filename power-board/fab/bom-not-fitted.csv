@@ -1,0 +1,10 @@
+Designator,Value,Footprint,JLCPCB Part #,MF,MP,EQUIV_OK,Reason
+MNT1,"M2 3.5mm Pad",MOUNTHOLE_M2_3.5MM_PAD,,,,,MOUNTHOLE in footprint
+MNT2,"M2 3.5mm Pad",MOUNTHOLE_M2_3.5MM_PAD,,,,,MOUNTHOLE in footprint
+MNT3,"M2 3.5mm Pad",MOUNTHOLE_M2_3.5MM_PAD,,,,,MOUNTHOLE in footprint
+MNT4,"M2 3.5mm Pad",MOUNTHOLE_M2_3.5MM_PAD,,,,,MOUNTHOLE in footprint
+R7,"NC/0R 5%",0201_RESISTOR,,,,,NC/ in value
+R8,"NC/0R 5%",0201_RESISTOR,,,,,NC/ in value
+R9,"NC/0R 5%",0201_RESISTOR,,,,,NC/ in value
+R10,"NC/0R 5%",0201_RESISTOR,,,,,NC/ in value
+TP1,"TEST_POINT_1MM",TEST_POINT,,,,,TEST_POINT in footprint

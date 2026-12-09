@@ -1,0 +1,59 @@
+// SPDX-License-Identifier: (GPL-2.0+ OR MIT)
+/*
+ * RK3566 KVM board, RevB.
+ *
+ * UNTESTED: RevB has not been built. This tree is the RevA tree, which booted
+ * and passed checkout, plus the changes the RevB hardware needs:
+ *
+ *  - Wired Ethernet. RevB crosses the RGMII lines between GMAC1 and the
+ *    RTL8363NB switch, so GMAC1 is enabled and the switch's two copper ports
+ *    are declared as DSA user ports. The RGMII delays (tx_delay, rx_delay in
+ *    the RevA tree) are Rockchip reference values: the traces add no delay,
+ *    so expect to tune them on the first board.
+ *  - Status LEDs. RevB fits a red/green/blue LED in place of the
+ *    red/blue/yellow one, on the same drive lines: the line that drove red
+ *    now drives green, blue now red, and yellow now blue.
+ *
+ * With GMAC1 enabled its MDIO pins belong to the MAC, so the bit-banged
+ * rtlmdio.py helper (and rtl8363-leds.service, which uses it) is for RevA
+ * only. On RevB the switch driver owns the switch.
+ */
+
+#include "rk3566-kvm-board-reva.dts"
+
+/ {
+	model = "RK3566 KVM board RevB";
+};
+
+&gmac1 {
+	status = "okay";
+
+	mdio {
+		switch@0 {
+			ports {
+				/* The second copper PHY answers as logical port 2. */
+				port@1 {
+					reg = <1>;
+					label = "lan1";
+				};
+
+				port@2 {
+					reg = <2>;
+					label = "lan2";
+				};
+			};
+		};
+	};
+};
+
+&leds {
+	front-red    { label = "front:green"; linux,default-trigger = "heartbeat"; };
+	front-blue   { label = "front:red";   linux,default-trigger = "none"; default-state = "off"; };
+	front-yellow { label = "front:blue"; };
+	back1-red    { label = "back1:green"; };
+	back1-blue   { label = "back1:red"; };
+	back1-yellow { label = "back1:blue"; };
+	back2-red    { label = "back2:green"; };
+	back2-blue   { label = "back2:red"; };
+	back2-yellow { label = "back2:blue"; };
+};

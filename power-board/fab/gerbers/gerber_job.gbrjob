@@ -1,0 +1,23 @@
+{
+    "Header": {
+        "Comment": "All values are metric (mm)",
+        "CreationDate": "2026-11-23T20:04:55Z",
+        "GenerationSoftware": {
+            "Application": "Fusion Electronics",
+            "Vendor": "Autodesk",
+            "Version": "9.7.0"
+        },
+        "Part": "Single"
+    },
+    "Overall": {
+        "BoardThickness": 0.8908,
+        "LayerNumber": 2,
+        "Name": {
+            "ProjectId": "RK3566 KVM power board RevA.2"
+        },
+        "Size": {
+            "X": 83,
+            "Y": 49.7
+        }
+    }
+}
