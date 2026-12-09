@@ -29,7 +29,7 @@ you can build your own or use it as a starting point.
 | | |
 |---|---|
 | SoC | Rockchip RK3566 (4x Cortex-A55, Mali-G52, H.264/H.265 encode and decode) |
-| Memory | 1 GB DDR3 |
+| Memory | 1 GB DDR3L (two 512 MB Micron MT41K256M16 chips) |
 | Storage | SPI NOR for the bootloader, microSD for the OS |
 | HDMI in | RK628H to MIPI CSI-2 (4 lanes), 1080p60, with audio |
 | HDMI out | Up to 4K60, from the SoC |

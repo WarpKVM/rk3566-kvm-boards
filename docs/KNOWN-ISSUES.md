@@ -9,7 +9,7 @@ in the design but not yet validated on hardware.
 | Issue on RevA | RevB |
 |---|---|
 | RGMII TX and RX not crossed between the SoC and the switch, so wired Ethernet could not pass data | Crossed over ([REVB-CHANGES.md](REVB-CHANGES.md), section 1) |
-| DDR3 chip selects split across two ranks, so only 512 MB of the 1 GB was usable | Both DRAMs on CS0 and ODT0 (section 2) |
+| DDR3L chip selects split across two ranks, so only 512 MB of the 1 GB was usable | Both DRAMs on CS0 and ODT0 (section 2) |
 | HDMI input 5 V back-driven by the board, so HDMI_DET always read connected | Pull-ups moved to their own net (section 3) |
 | Green RJ45 LEDs crossed between the jacks | Swapped (section 4) |
 | VDD_GPU output parts too close together; a solder bridge shorted the GPU rail on one unit | Spaced apart (section 6) |
