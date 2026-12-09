@@ -66827,7 +66827,7 @@ and  shall not be liable for any damages arising from the use or application of 
 <part name="C59" library="!GPLIB_PASSIVE" library_urn="urn:adsk.wipprod:fs.file:vf.IrtJrDLLQhODeDTAqh2DXg" deviceset="CAP_0201" device="_1UF_16V" package3d_urn="urn:adsk.wipprod:fs.file:vf.hByG17rkSRy81arQsXwVpg?version=2" value="1uF 16V"/>
 <part name="C146" library="!GPLIB_PASSIVE" library_urn="urn:adsk.wipprod:fs.file:vf.IrtJrDLLQhODeDTAqh2DXg" deviceset="CAP_0201" device="_100NF_10V" package3d_urn="urn:adsk.wipprod:fs.file:vf.hByG17rkSRy81arQsXwVpg?version=2" value="100nF 10V"/>
 <part name="C48" library="!GPLIB_PASSIVE" library_urn="urn:adsk.wipprod:fs.file:vf.IrtJrDLLQhODeDTAqh2DXg" deviceset="CAP_0201" device="_100NF_10V" package3d_urn="urn:adsk.wipprod:fs.file:vf.hByG17rkSRy81arQsXwVpg?version=2" value="100nF 10V"/>
-<part name="C33" library="!GPLIB_PASSIVE" library_urn="urn:adsk.wipprod:fs.file:vf.IrtJrDLLQhODeDTAqh2DXg" deviceset="CAP_0201" device="_1NF_25V" package3d_urn="urn:adsk.wipprod:fs.file:vf.hByG17rkSRy81arQsXwVpg?version=2" technology="_DNP" value="NC/1nF 25V"/>
+<part name="C33" library="!GPLIB_PASSIVE" library_urn="urn:adsk.wipprod:fs.file:vf.IrtJrDLLQhODeDTAqh2DXg" deviceset="CAP_0201" device="_1NF_25V" package3d_urn="urn:adsk.wipprod:fs.file:vf.hByG17rkSRy81arQsXwVpg?version=2" value="1nF 25V"/>
 <part name="S2" library="!GPLIB_CONN" library_urn="urn:adsk.wipprod:fs.file:vf.1peX8DQkQuCjYnMCsSn7OQ" deviceset="SW_TACT_SPST" device="_TS-1088-AR02016" package3d_urn="urn:adsk.wipprod:fs.file:vf.Rvf_fYcPRaSqBZhOseNcyQ?version=1" value="TS-1088-AR02016"/>
 <part name="C1" library="!GPLIB_PASSIVE" library_urn="urn:adsk.wipprod:fs.file:vf.IrtJrDLLQhODeDTAqh2DXg" deviceset="CAP_0402" device="_10UF_10V_X5R" package3d_urn="urn:adsk.wipprod:fs.file:vf.-7CXATQXR4e5pg4Y1eUmgg?version=2" value="10uF 10V"/>
 <part name="C9" library="!GPLIB_PASSIVE" library_urn="urn:adsk.wipprod:fs.file:vf.IrtJrDLLQhODeDTAqh2DXg" deviceset="CAP_0201" device="_100NF_10V" package3d_urn="urn:adsk.wipprod:fs.file:vf.hByG17rkSRy81arQsXwVpg?version=2" value="100nF 10V"/>
@@ -67124,9 +67124,9 @@ and  shall not be liable for any damages arising from the use or application of 
 <part name="R32" library="!GPLIB_PASSIVE" library_urn="urn:adsk.wipprod:fs.file:vf.IrtJrDLLQhODeDTAqh2DXg" deviceset="RES_0402" device="_1K_1%" package3d_urn="urn:adsk.wipprod:fs.file:vf.BKyyp4HiTA2iL7a0rIEC9Q?version=2" value="1kΩ 1%"/>
 <part name="R33" library="!GPLIB_PASSIVE" library_urn="urn:adsk.wipprod:fs.file:vf.IrtJrDLLQhODeDTAqh2DXg" deviceset="RES_0201" device="_100K_5%" package3d_urn="urn:adsk.wipprod:fs.file:vf.ay7T74o9SL-BLL3Ek4fqkA?version=2" value="100kΩ 5%"/>
 <part name="ED5" library="!GPLIB_ACTIVE" library_urn="urn:adsk.wipprod:fs.file:vf.-G41kLDZQQmJL77IKxwzag" deviceset="TVS_ESD_1CH_BI" device="_KLXES15AAA1" package3d_urn="urn:adsk.wipprod:fs.file:vf.LGPAy5i6TkKHQ2vStUbW9A?version=2" value="KLXES15AAA1"/>
-<part name="C37" library="!GPLIB_PASSIVE" library_urn="urn:adsk.wipprod:fs.file:vf.IrtJrDLLQhODeDTAqh2DXg" deviceset="CAP_0201" device="_1NF_25V" package3d_urn="urn:adsk.wipprod:fs.file:vf.hByG17rkSRy81arQsXwVpg?version=2" technology="_DNP" value="NC/1nF 25V"/>
-<part name="C40" library="!GPLIB_PASSIVE" library_urn="urn:adsk.wipprod:fs.file:vf.IrtJrDLLQhODeDTAqh2DXg" deviceset="CAP_0201" device="_1NF_25V" package3d_urn="urn:adsk.wipprod:fs.file:vf.hByG17rkSRy81arQsXwVpg?version=2" technology="_DNP" value="NC/1nF 25V"/>
-<part name="C131" library="!GPLIB_PASSIVE" library_urn="urn:adsk.wipprod:fs.file:vf.IrtJrDLLQhODeDTAqh2DXg" deviceset="CAP_0201" device="_1NF_25V" package3d_urn="urn:adsk.wipprod:fs.file:vf.hByG17rkSRy81arQsXwVpg?version=2" technology="_DNP" value="NC/1nF 25V"/>
+<part name="C37" library="!GPLIB_PASSIVE" library_urn="urn:adsk.wipprod:fs.file:vf.IrtJrDLLQhODeDTAqh2DXg" deviceset="CAP_0201" device="_1NF_25V" package3d_urn="urn:adsk.wipprod:fs.file:vf.hByG17rkSRy81arQsXwVpg?version=2" value="1nF 25V"/>
+<part name="C40" library="!GPLIB_PASSIVE" library_urn="urn:adsk.wipprod:fs.file:vf.IrtJrDLLQhODeDTAqh2DXg" deviceset="CAP_0201" device="_1NF_25V" package3d_urn="urn:adsk.wipprod:fs.file:vf.hByG17rkSRy81arQsXwVpg?version=2" value="1nF 25V"/>
+<part name="C131" library="!GPLIB_PASSIVE" library_urn="urn:adsk.wipprod:fs.file:vf.IrtJrDLLQhODeDTAqh2DXg" deviceset="CAP_0201" device="_1NF_25V" package3d_urn="urn:adsk.wipprod:fs.file:vf.hByG17rkSRy81arQsXwVpg?version=2" value="1nF 25V"/>
 <part name="C140" library="!GPLIB_PASSIVE" library_urn="urn:adsk.wipprod:fs.file:vf.IrtJrDLLQhODeDTAqh2DXg" deviceset="CAP_0201" device="_1UF_16V" package3d_urn="urn:adsk.wipprod:fs.file:vf.hByG17rkSRy81arQsXwVpg?version=2" value="1uF 16V"/>
 <part name="R63" library="!GPLIB_PASSIVE" library_urn="urn:adsk.wipprod:fs.file:vf.IrtJrDLLQhODeDTAqh2DXg" deviceset="RES_0201" device="_0R_5%" package3d_urn="urn:adsk.wipprod:fs.file:vf.ay7T74o9SL-BLL3Ek4fqkA?version=2" value="0Ω 5%"/>
 <part name="R201" library="!GPLIB_PASSIVE" library_urn="urn:adsk.wipprod:fs.file:vf.IrtJrDLLQhODeDTAqh2DXg" deviceset="RES_0201" device="_2K2_5%" package3d_urn="urn:adsk.wipprod:fs.file:vf.ay7T74o9SL-BLL3Ek4fqkA?version=2" value="2.2kΩ 5%"/>
@@ -67208,7 +67208,7 @@ and  shall not be liable for any damages arising from the use or application of 
 <part name="SUPPLY311" library="!GPLIB_SCHEMATIC" library_urn="urn:adsk.wipprod:fs.file:vf.p7EroSR6Ry-Nn1Xfcszgcw" deviceset="GND_EARTH" device="" value="GND"/>
 <part name="SUPPLY312" library="!GPLIB_SCHEMATIC" library_urn="urn:adsk.wipprod:fs.file:vf.p7EroSR6Ry-Nn1Xfcszgcw" deviceset="GND_EARTH" device="" value="GND"/>
 <part name="SUPPLY310" library="!GPLIB_SCHEMATIC" library_urn="urn:adsk.wipprod:fs.file:vf.p7EroSR6Ry-Nn1Xfcszgcw" deviceset="GND_EARTH" device="" value="GND"/>
-<part name="R19" library="!GPLIB_PASSIVE" library_urn="urn:adsk.wipprod:fs.file:vf.IrtJrDLLQhODeDTAqh2DXg" deviceset="RES_0402" device="_4K7_1%" package3d_urn="urn:adsk.wipprod:fs.file:vf.BKyyp4HiTA2iL7a0rIEC9Q?version=2" technology="_DNP" value="NC/4.7kΩ 1%"/>
+<part name="R19" library="!GPLIB_PASSIVE" library_urn="urn:adsk.wipprod:fs.file:vf.IrtJrDLLQhODeDTAqh2DXg" deviceset="RES_0402" device="_4K7_1%" package3d_urn="urn:adsk.wipprod:fs.file:vf.BKyyp4HiTA2iL7a0rIEC9Q?version=2" value="4.7kΩ 1%"/>
 <part name="SUPPLY316" library="!GPLIB_SCHEMATIC" library_urn="urn:adsk.wipprod:fs.file:vf.p7EroSR6Ry-Nn1Xfcszgcw" deviceset="GND_EARTH" device="" value="GND"/>
 <part name="R20" library="!GPLIB_PASSIVE" library_urn="urn:adsk.wipprod:fs.file:vf.IrtJrDLLQhODeDTAqh2DXg" deviceset="RES_0402" device="_4K7_1%" package3d_urn="urn:adsk.wipprod:fs.file:vf.BKyyp4HiTA2iL7a0rIEC9Q?version=2" value="4.7kΩ 1%"/>
 <part name="SUPPLY455" library="!GPLIB_SCHEMATIC" library_urn="urn:adsk.wipprod:fs.file:vf.p7EroSR6Ry-Nn1Xfcszgcw" deviceset="GND_EARTH" device="" value="GND"/>
@@ -67216,13 +67216,13 @@ and  shall not be liable for any damages arising from the use or application of 
 <part name="SUPPLY458" library="!GPLIB_SCHEMATIC" library_urn="urn:adsk.wipprod:fs.file:vf.p7EroSR6Ry-Nn1Xfcszgcw" deviceset="GND_EARTH" device="" value="GND"/>
 <part name="R162" library="!GPLIB_PASSIVE" library_urn="urn:adsk.wipprod:fs.file:vf.IrtJrDLLQhODeDTAqh2DXg" deviceset="RES_0402" device="_4K7_1%" package3d_urn="urn:adsk.wipprod:fs.file:vf.BKyyp4HiTA2iL7a0rIEC9Q?version=2" technology="_DNP" value="NC/4.7kΩ 1%"/>
 <part name="SUPPLY459" library="!GPLIB_SCHEMATIC" library_urn="urn:adsk.wipprod:fs.file:vf.p7EroSR6Ry-Nn1Xfcszgcw" deviceset="GND_EARTH" device="" value="GND"/>
-<part name="R224" library="!GPLIB_PASSIVE" library_urn="urn:adsk.wipprod:fs.file:vf.IrtJrDLLQhODeDTAqh2DXg" deviceset="RES_0402" device="_4K7_1%" package3d_urn="urn:adsk.wipprod:fs.file:vf.BKyyp4HiTA2iL7a0rIEC9Q?version=2" value="4.7kΩ 1%"/>
+<part name="R224" library="!GPLIB_PASSIVE" library_urn="urn:adsk.wipprod:fs.file:vf.IrtJrDLLQhODeDTAqh2DXg" deviceset="RES_0402" device="_4K7_1%" package3d_urn="urn:adsk.wipprod:fs.file:vf.BKyyp4HiTA2iL7a0rIEC9Q?version=2" technology="_DNP" value="NC/4.7kΩ 1%"/>
 <part name="SUPPLY460" library="!GPLIB_SCHEMATIC" library_urn="urn:adsk.wipprod:fs.file:vf.p7EroSR6Ry-Nn1Xfcszgcw" deviceset="GND_EARTH" device="" value="GND"/>
-<part name="R225" library="!GPLIB_PASSIVE" library_urn="urn:adsk.wipprod:fs.file:vf.IrtJrDLLQhODeDTAqh2DXg" deviceset="RES_0402" device="_4K7_1%" package3d_urn="urn:adsk.wipprod:fs.file:vf.BKyyp4HiTA2iL7a0rIEC9Q?version=2" value="4.7kΩ 1%"/>
+<part name="R225" library="!GPLIB_PASSIVE" library_urn="urn:adsk.wipprod:fs.file:vf.IrtJrDLLQhODeDTAqh2DXg" deviceset="RES_0402" device="_4K7_1%" package3d_urn="urn:adsk.wipprod:fs.file:vf.BKyyp4HiTA2iL7a0rIEC9Q?version=2" technology="_DNP" value="NC/4.7kΩ 1%"/>
 <part name="R227" library="!GPLIB_PASSIVE" library_urn="urn:adsk.wipprod:fs.file:vf.IrtJrDLLQhODeDTAqh2DXg" deviceset="RES_0402" device="_4K7_1%" package3d_urn="urn:adsk.wipprod:fs.file:vf.BKyyp4HiTA2iL7a0rIEC9Q?version=2" technology="_DNP" value="NC/4.7kΩ 1%"/>
 <part name="R229" library="!GPLIB_PASSIVE" library_urn="urn:adsk.wipprod:fs.file:vf.IrtJrDLLQhODeDTAqh2DXg" deviceset="RES_0402" device="_4K7_1%" package3d_urn="urn:adsk.wipprod:fs.file:vf.BKyyp4HiTA2iL7a0rIEC9Q?version=2" value="4.7kΩ 1%"/>
 <part name="R230" library="!GPLIB_PASSIVE" library_urn="urn:adsk.wipprod:fs.file:vf.IrtJrDLLQhODeDTAqh2DXg" deviceset="RES_0402" device="_4K7_1%" package3d_urn="urn:adsk.wipprod:fs.file:vf.BKyyp4HiTA2iL7a0rIEC9Q?version=2" value="4.7kΩ 1%"/>
-<part name="R231" library="!GPLIB_PASSIVE" library_urn="urn:adsk.wipprod:fs.file:vf.IrtJrDLLQhODeDTAqh2DXg" deviceset="RES_0402" device="_4K7_1%" package3d_urn="urn:adsk.wipprod:fs.file:vf.BKyyp4HiTA2iL7a0rIEC9Q?version=2" technology="_DNP" value="NC/4.7kΩ 1%"/>
+<part name="R231" library="!GPLIB_PASSIVE" library_urn="urn:adsk.wipprod:fs.file:vf.IrtJrDLLQhODeDTAqh2DXg" deviceset="RES_0402" device="_4K7_1%" package3d_urn="urn:adsk.wipprod:fs.file:vf.BKyyp4HiTA2iL7a0rIEC9Q?version=2" value="4.7kΩ 1%"/>
 <part name="R139" library="!GPLIB_PASSIVE" library_urn="urn:adsk.wipprod:fs.file:vf.IrtJrDLLQhODeDTAqh2DXg" deviceset="RES_0201" device="_4K7_5%" package3d_urn="urn:adsk.wipprod:fs.file:vf.ay7T74o9SL-BLL3Ek4fqkA?version=2" value="4.7kΩ 5%"/>
 <part name="SUPPLY239" library="!GPLIB_SCHEMATIC" library_urn="urn:adsk.wipprod:fs.file:vf.p7EroSR6Ry-Nn1Xfcszgcw" deviceset="VCC3V3_PHY0" device="" value="VCC3V3_PHY0"/>
 <part name="LED2" library="!GPLIB_ACTIVE" library_urn="urn:adsk.wipprod:fs.file:vf.-G41kLDZQQmJL77IKxwzag" deviceset="LED_0402" device="_GREEN" package3d_urn="urn:adsk.wipprod:fs.file:vf.wD1wHY43Sn6Gibm0BVGfGg?version=2" value="Green"/>
@@ -72792,7 +72792,7 @@ PCM</text>
 <attribute name="NAME" x="119.38" y="129.54" size="1.27" layer="95"/>
 </instance>
 <instance part="C33" gate="G$1" x="190.5" y="185.42" smashed="yes">
-<attribute name="VALUE" x="195.326" y="186.69" size="1.27" layer="96"/>
+<attribute name="VALUE" x="197.866" y="186.69" size="1.27" layer="96"/>
 <attribute name="NAME" x="185.166" y="186.69" size="1.27" layer="95"/>
 </instance>
 <instance part="FRAME13" gate="G$2" x="325.12" y="0" smashed="yes">
@@ -72845,15 +72845,15 @@ PCM</text>
 <attribute name="NAME" x="181.102" y="199.898" size="1.27" layer="95"/>
 </instance>
 <instance part="C37" gate="G$1" x="144.78" y="177.8" smashed="yes">
-<attribute name="VALUE" x="149.606" y="178.562" size="1.27" layer="96"/>
+<attribute name="VALUE" x="152.146" y="178.562" size="1.27" layer="96"/>
 <attribute name="NAME" x="139.446" y="178.562" size="1.27" layer="95"/>
 </instance>
 <instance part="C40" gate="G$1" x="144.78" y="170.18" smashed="yes">
-<attribute name="VALUE" x="149.606" y="170.942" size="1.27" layer="96"/>
+<attribute name="VALUE" x="152.146" y="170.942" size="1.27" layer="96"/>
 <attribute name="NAME" x="139.446" y="170.942" size="1.27" layer="95"/>
 </instance>
 <instance part="C131" gate="G$1" x="144.78" y="160.02" smashed="yes">
-<attribute name="VALUE" x="149.606" y="160.782" size="1.27" layer="96"/>
+<attribute name="VALUE" x="152.146" y="160.782" size="1.27" layer="96"/>
 <attribute name="NAME" x="139.446" y="160.782" size="1.27" layer="95"/>
 </instance>
 <instance part="U1" gate="-O" x="63.5" y="185.42" smashed="yes">
@@ -79118,16 +79118,17 @@ AUDIO</text>
 <sheet name="">
 <description>LEDs/Buttons/Keys/DEBUG Header</description>
 <plain>
-<text x="27.94" y="256.54" size="6.4516" layer="91">POWER Key</text>
+<text x="25.4" y="256.54" size="6.4516" layer="91">POWER Key</text>
 <text x="165.1" y="256.54" size="6.4516" layer="91">LEDs</text>
-<text x="35.56" y="106.68" size="6.4516" layer="91">BT Pairing/Recovery</text>
-<text x="48.26" y="160.02" size="6.4516" layer="91">System Reset</text>
+<text x="25.4" y="93.98" size="6.4516" layer="91">BT Pairing/Recovery</text>
+<text x="25.4" y="147.32" size="6.4516" layer="91">System Reset</text>
 <text x="363.22" y="91.44" size="6.4516" layer="91">Debug</text>
-<text x="27.94" y="7.62" size="1.6764" layer="97">this button will do 2 things:
-1) connect to a GPIO to tell the system to enable BT pairing
-2) connect to the boot button (i think it's the boot button, maybe called recovery)
-when it's powered, the recovery/boot won't do anything if pressed, we'll just trigger the GPIO pin.
-When it's not powered, user can press the button and then plug it in, then it will be in bootloader mode</text>
+<text x="27.94" y="7.62" size="1.6764" layer="97" font="fixed">S5 pulls 2 lines low:
+1) BT_PAIRING (GPIO0_D6): starts BT pairing.
+2) SARADC_VIN0 (recovery key): read by the Rockchip loader, not the boot ROM.
+
+Pressed while running: BT pairing only.
+Held at power-on: Rockusb recovery download mode.</text>
 <text x="213.36" y="106.68" size="5.08" layer="97">Front</text>
 <text x="198.12" y="241.3" size="5.08" layer="97">Back 1</text>
 <text x="340.36" y="243.84" size="5.08" layer="97">Back 2</text>
@@ -79135,7 +79136,9 @@ When it's not powered, user can press the button and then plug it in, then it wi
 <text x="246.38" y="269.24" size="1.778" layer="97" font="custom" fontFamily="Courier New">Red     2.2V     220Ω    (5-2.2)/0.220      12.7mA</text>
 <text x="246.38" y="266.7" size="1.778" layer="97" font="custom" fontFamily="Courier New">Yellow  2.2V     220Ω    (5-2.2)/0.220      12.7mA</text>
 <text x="246.38" y="264.16" size="1.778" layer="97" font="custom" fontFamily="Courier New">Blue    3.2V     150Ω    (5-3.2)/0.150      12mA</text>
-<text x="22.86" y="218.44" size="6.4516" layer="91">Maskrom Key</text>
+<text x="25.4" y="210.82" size="6.4516" layer="91">Maskrom Key</text>
+<text x="30.48" y="167.64" size="1.6764" layer="97" font="fixed">MaskROM key: hold while powering on to force USB download mode.
+(Pulls FSPI_CLK low so the SPI flash can't boot. Remove any microSD.)</text>
 </plain>
 <instances>
 <instance part="D2" gate="G$1" x="86.36" y="238.76" smashed="yes" rot="R180">
@@ -79158,17 +79161,17 @@ When it's not powered, user can press the button and then plug it in, then it wi
 <attribute name="NAME" x="128.35" y="85.008" size="1.778" layer="95" rot="R180" align="center"/>
 <attribute name="VALUE" x="137.05" y="81.58" size="1.778" layer="96" rot="R180" align="center"/>
 </instance>
-<instance part="D17" gate="G$1" x="96.52" y="137.16" smashed="yes" rot="R180">
-<attribute name="NAME" x="90.932" y="141.605" size="1.27" layer="95"/>
-<attribute name="VALUE" x="90.932" y="139.319" size="1.27" layer="96"/>
+<instance part="D17" gate="G$1" x="96.52" y="124.46" smashed="yes" rot="R180">
+<attribute name="NAME" x="90.932" y="128.905" size="1.27" layer="95"/>
+<attribute name="VALUE" x="90.932" y="126.619" size="1.27" layer="96"/>
 </instance>
-<instance part="R258" gate="G$1" x="63.5" y="144.78" smashed="yes">
-<attribute name="VALUE" x="75.946" y="147.32" size="1.27" layer="96" align="center"/>
-<attribute name="NAME" x="63.5" y="147.32" size="1.27" layer="95" align="center"/>
+<instance part="R258" gate="G$1" x="63.5" y="132.08" smashed="yes">
+<attribute name="VALUE" x="75.946" y="134.62" size="1.27" layer="96" align="center"/>
+<attribute name="NAME" x="63.5" y="134.62" size="1.27" layer="95" align="center"/>
 </instance>
-<instance part="S4" gate="G$1" x="114.3" y="144.78" smashed="yes">
-<attribute name="NAME" x="108.03" y="153.588" size="1.778" layer="95" rot="R180" align="center"/>
-<attribute name="VALUE" x="116.73" y="150.16" size="1.778" layer="96" rot="R180" align="center"/>
+<instance part="S4" gate="G$1" x="114.3" y="132.08" smashed="yes">
+<attribute name="NAME" x="108.03" y="140.888" size="1.778" layer="95" rot="R180" align="center"/>
+<attribute name="VALUE" x="116.73" y="137.46" size="1.778" layer="96" rot="R180" align="center"/>
 </instance>
 <instance part="S2" gate="G$1" x="101.6" y="248.92" smashed="yes">
 <attribute name="NAME" x="95.33" y="257.728" size="1.778" layer="95" rot="R180" align="center"/>
@@ -79243,50 +79246,50 @@ When it's not powered, user can press the button and then plug it in, then it wi
 <instance part="SUPPLY409" gate="G$1" x="411.48" y="119.38" smashed="yes">
 <attribute name="VALUE" x="411.48" y="113.03" size="1.27" layer="96" align="bottom-center"/>
 </instance>
-<instance part="SUPPLY394" gate="G$1" x="124.46" y="134.62" smashed="yes">
-<attribute name="VALUE" x="124.46" y="128.27" size="1.27" layer="96" align="bottom-center"/>
+<instance part="SUPPLY394" gate="G$1" x="124.46" y="121.92" smashed="yes">
+<attribute name="VALUE" x="124.46" y="115.57" size="1.27" layer="96" align="bottom-center"/>
 </instance>
 <instance part="SUPPLY410" gate="G$1" x="144.78" y="66.04" smashed="yes">
 <attribute name="VALUE" x="144.78" y="59.69" size="1.27" layer="96" align="bottom-center"/>
 </instance>
-<instance part="R39" gate="G$1" x="38.1" y="208.28" smashed="yes">
-<attribute name="VALUE" x="38.1" y="210.82" size="1.524" layer="96"/>
-<attribute name="NAME" x="38.1" y="213.36" size="1.524" layer="95"/>
+<instance part="R39" gate="G$1" x="38.1" y="200.66" smashed="yes">
+<attribute name="VALUE" x="38.1" y="203.2" size="1.524" layer="96"/>
+<attribute name="NAME" x="38.1" y="205.74" size="1.524" layer="95"/>
 </instance>
-<instance part="Q3" gate="G$1" x="60.96" y="198.12" smashed="yes" rot="MR0">
-<attribute name="NAME" x="58.42" y="198.12" size="1.524" layer="95" rot="MR0"/>
-<attribute name="VALUE" x="58.42" y="195.58" size="1.524" layer="96" rot="MR0"/>
+<instance part="Q3" gate="G$1" x="60.96" y="190.5" smashed="yes" rot="MR0">
+<attribute name="NAME" x="58.42" y="190.5" size="1.524" layer="95" rot="MR0"/>
+<attribute name="VALUE" x="58.42" y="187.96" size="1.524" layer="96" rot="MR0"/>
 </instance>
-<instance part="SUPPLY130" gate="G$1" x="60.96" y="190.5" smashed="yes">
-<attribute name="VALUE" x="60.96" y="184.15" size="1.27" layer="96" align="bottom-center"/>
+<instance part="SUPPLY130" gate="G$1" x="60.96" y="182.88" smashed="yes">
+<attribute name="VALUE" x="60.96" y="176.53" size="1.27" layer="96" align="bottom-center"/>
 </instance>
 <instance part="SUPPLY132" gate="G$1" x="111.76" y="236.22" smashed="yes">
 <attribute name="VALUE" x="111.76" y="229.87" size="1.27" layer="96" align="bottom-center"/>
 </instance>
-<instance part="D1" gate="G$1" x="76.2" y="198.12" smashed="yes" rot="R90">
-<attribute name="NAME" x="80.772" y="200.025" size="1.27" layer="95"/>
-<attribute name="VALUE" x="80.772" y="197.739" size="1.27" layer="96"/>
+<instance part="D1" gate="G$1" x="76.2" y="190.5" smashed="yes" rot="R90">
+<attribute name="NAME" x="80.772" y="192.405" size="1.27" layer="95"/>
+<attribute name="VALUE" x="80.772" y="190.119" size="1.27" layer="96"/>
 </instance>
-<instance part="SUPPLY133" gate="G$1" x="76.2" y="190.5" smashed="yes">
-<attribute name="VALUE" x="76.2" y="184.15" size="1.27" layer="96" align="bottom-center"/>
+<instance part="SUPPLY133" gate="G$1" x="76.2" y="182.88" smashed="yes">
+<attribute name="VALUE" x="76.2" y="176.53" size="1.27" layer="96" align="bottom-center"/>
 </instance>
-<instance part="SUPPLY134" gate="G$1" x="144.78" y="215.9" smashed="yes" rot="MR0">
-<attribute name="VALUE" x="144.78" y="220.345" size="1.27" layer="96" rot="MR0" align="center"/>
+<instance part="SUPPLY134" gate="G$1" x="144.78" y="208.28" smashed="yes" rot="MR0">
+<attribute name="VALUE" x="144.78" y="212.725" size="1.27" layer="96" rot="MR0" align="center"/>
 </instance>
-<instance part="R92" gate="G$1" x="96.52" y="203.2" smashed="yes" rot="R270">
-<attribute name="VALUE" x="99.06" y="198.12" size="1.27" layer="96"/>
-<attribute name="NAME" x="99.06" y="200.66" size="1.27" layer="95"/>
+<instance part="R92" gate="G$1" x="96.52" y="195.58" smashed="yes" rot="R270">
+<attribute name="VALUE" x="99.06" y="190.5" size="1.27" layer="96"/>
+<attribute name="NAME" x="99.06" y="193.04" size="1.27" layer="95"/>
 </instance>
-<instance part="SUPPLY163" gate="G$1" x="96.52" y="190.5" smashed="yes">
-<attribute name="VALUE" x="96.52" y="184.15" size="1.27" layer="96" align="bottom-center"/>
+<instance part="SUPPLY163" gate="G$1" x="96.52" y="182.88" smashed="yes">
+<attribute name="VALUE" x="96.52" y="176.53" size="1.27" layer="96" align="bottom-center"/>
 </instance>
-<instance part="S1" gate="G$1" x="111.76" y="208.28" smashed="yes">
-<attribute name="NAME" x="105.49" y="217.088" size="1.778" layer="95" rot="R180" align="center"/>
-<attribute name="VALUE" x="114.19" y="213.66" size="1.778" layer="96" rot="R180" align="center"/>
+<instance part="S1" gate="G$1" x="111.76" y="200.66" smashed="yes">
+<attribute name="NAME" x="105.49" y="209.468" size="1.778" layer="95" rot="R180" align="center"/>
+<attribute name="VALUE" x="114.19" y="206.04" size="1.778" layer="96" rot="R180" align="center"/>
 </instance>
-<instance part="R94" gate="G$1" x="129.54" y="208.28" smashed="yes">
-<attribute name="VALUE" x="129.54" y="210.82" size="1.524" layer="96"/>
-<attribute name="NAME" x="129.54" y="213.36" size="1.524" layer="95"/>
+<instance part="R94" gate="G$1" x="129.54" y="200.66" smashed="yes">
+<attribute name="VALUE" x="129.54" y="203.2" size="1.524" layer="96"/>
+<attribute name="NAME" x="129.54" y="205.74" size="1.524" layer="95"/>
 </instance>
 <instance part="C234" gate="G$1" x="66.04" y="71.12" smashed="yes" rot="R270">
 <attribute name="VALUE" x="68.58" y="66.04" size="1.524" layer="96"/>
@@ -79483,11 +79486,11 @@ When it's not powered, user can press the button and then plug it in, then it wi
 <instance part="SUPPLY538" gate="G$1" x="292.1" y="78.74" smashed="yes">
 <attribute name="VALUE" x="292.1" y="72.39" size="1.27" layer="96" align="bottom-center"/>
 </instance>
-<instance part="TP19" gate="G$1" x="33.02" y="200.66" smashed="yes">
-<attribute name="NAME" x="38.862" y="199.898" size="1.27" layer="95"/>
+<instance part="TP19" gate="G$1" x="33.02" y="193.04" smashed="yes">
+<attribute name="NAME" x="38.862" y="192.278" size="1.27" layer="95"/>
 </instance>
-<instance part="TP20" gate="G$1" x="38.1" y="137.16" smashed="yes">
-<attribute name="NAME" x="43.942" y="136.398" size="1.27" layer="95"/>
+<instance part="TP20" gate="G$1" x="38.1" y="124.46" smashed="yes">
+<attribute name="NAME" x="43.942" y="123.698" size="1.27" layer="95"/>
 </instance>
 </instances>
 <busses>
@@ -79505,11 +79508,11 @@ When it's not powered, user can press the button and then plug it in, then it wi
 <pinref part="D18" gate="G$1" pin="1"/>
 </segment>
 <segment>
-<wire x1="96.52" y1="137.16" x2="124.46" y2="137.16" width="0.1524" layer="91"/>
-<wire x1="124.46" y1="137.16" x2="124.46" y2="134.62" width="0.1524" layer="91"/>
-<wire x1="119.38" y1="144.78" x2="124.46" y2="144.78" width="0.1524" layer="91"/>
-<wire x1="124.46" y1="144.78" x2="124.46" y2="137.16" width="0.1524" layer="91"/>
-<junction x="124.46" y="137.16"/>
+<wire x1="96.52" y1="124.46" x2="124.46" y2="124.46" width="0.1524" layer="91"/>
+<wire x1="124.46" y1="124.46" x2="124.46" y2="121.92" width="0.1524" layer="91"/>
+<wire x1="119.38" y1="132.08" x2="124.46" y2="132.08" width="0.1524" layer="91"/>
+<wire x1="124.46" y1="132.08" x2="124.46" y2="124.46" width="0.1524" layer="91"/>
+<junction x="124.46" y="124.46"/>
 <pinref part="SUPPLY394" gate="G$1" pin="GND"/>
 <pinref part="S4" gate="G$1" pin="2"/>
 <pinref part="D17" gate="G$1" pin="1"/>
@@ -79543,7 +79546,7 @@ When it's not powered, user can press the button and then plug it in, then it wi
 </segment>
 <segment>
 <pinref part="SUPPLY130" gate="G$1" pin="GND"/>
-<wire x1="60.96" y1="190.5" x2="60.96" y2="193.04" width="0.1524" layer="91"/>
+<wire x1="60.96" y1="182.88" x2="60.96" y2="185.42" width="0.1524" layer="91"/>
 <pinref part="Q3" gate="G$1" pin="E"/>
 </segment>
 <segment>
@@ -79557,12 +79560,12 @@ When it's not powered, user can press the button and then plug it in, then it wi
 <pinref part="D2" gate="G$1" pin="1"/>
 </segment>
 <segment>
-<wire x1="76.2" y1="198.12" x2="76.2" y2="190.5" width="0.1524" layer="91"/>
+<wire x1="76.2" y1="190.5" x2="76.2" y2="182.88" width="0.1524" layer="91"/>
 <pinref part="SUPPLY133" gate="G$1" pin="GND"/>
 <pinref part="D1" gate="G$1" pin="1"/>
 </segment>
 <segment>
-<wire x1="96.52" y1="195.58" x2="96.52" y2="190.5" width="0.1524" layer="91"/>
+<wire x1="96.52" y1="187.96" x2="96.52" y2="182.88" width="0.1524" layer="91"/>
 <pinref part="SUPPLY163" gate="G$1" pin="GND"/>
 <pinref part="R92" gate="G$1" pin="P$1"/>
 </segment>
@@ -79694,23 +79697,23 @@ When it's not powered, user can press the button and then plug it in, then it wi
 </net>
 <net name="RESETN" class="0">
 <segment>
-<wire x1="63.5" y1="144.78" x2="35.56" y2="144.78" width="0.1524" layer="91"/>
-<label x="27.94" y="144.78" size="1.27" layer="95" rot="R180" xref="yes"/>
-<wire x1="35.56" y1="144.78" x2="27.94" y2="144.78" width="0.1524" layer="91"/>
-<wire x1="38.1" y1="137.16" x2="35.56" y2="137.16" width="0.1524" layer="91"/>
-<wire x1="35.56" y1="137.16" x2="35.56" y2="144.78" width="0.1524" layer="91"/>
-<junction x="35.56" y="144.78"/>
+<wire x1="63.5" y1="132.08" x2="35.56" y2="132.08" width="0.1524" layer="91"/>
+<label x="27.94" y="132.08" size="1.27" layer="95" rot="R180" xref="yes"/>
+<wire x1="35.56" y1="132.08" x2="27.94" y2="132.08" width="0.1524" layer="91"/>
+<wire x1="38.1" y1="124.46" x2="35.56" y2="124.46" width="0.1524" layer="91"/>
+<wire x1="35.56" y1="124.46" x2="35.56" y2="132.08" width="0.1524" layer="91"/>
+<junction x="35.56" y="132.08"/>
 <pinref part="TP20" gate="G$1" pin="1"/>
 <pinref part="R258" gate="G$1" pin="P$2"/>
 </segment>
 </net>
 <net name="N$119" class="0">
 <segment>
-<wire x1="71.12" y1="144.78" x2="81.28" y2="144.78" width="0.1524" layer="91"/>
-<wire x1="81.28" y1="144.78" x2="109.22" y2="144.78" width="0.1524" layer="91"/>
-<wire x1="88.9" y1="137.16" x2="81.28" y2="137.16" width="0.1524" layer="91"/>
-<wire x1="81.28" y1="137.16" x2="81.28" y2="144.78" width="0.1524" layer="91"/>
-<junction x="81.28" y="144.78"/>
+<wire x1="71.12" y1="132.08" x2="81.28" y2="132.08" width="0.1524" layer="91"/>
+<wire x1="81.28" y1="132.08" x2="109.22" y2="132.08" width="0.1524" layer="91"/>
+<wire x1="88.9" y1="124.46" x2="81.28" y2="124.46" width="0.1524" layer="91"/>
+<wire x1="81.28" y1="124.46" x2="81.28" y2="132.08" width="0.1524" layer="91"/>
+<junction x="81.28" y="132.08"/>
 <pinref part="S4" gate="G$1" pin="1"/>
 <pinref part="R258" gate="G$1" pin="P$1"/>
 <pinref part="D17" gate="G$1" pin="2"/>
@@ -79779,7 +79782,7 @@ When it's not powered, user can press the button and then plug it in, then it wi
 </net>
 <net name="N$112" class="0">
 <segment>
-<wire x1="17.78" y1="172.72" x2="154.94" y2="172.72" width="0.1524" layer="91"/>
+<wire x1="17.78" y1="162.56" x2="154.94" y2="162.56" width="0.1524" layer="91"/>
 </segment>
 </net>
 <net name="VCC_3V3" class="0">
@@ -79795,31 +79798,31 @@ When it's not powered, user can press the button and then plug it in, then it wi
 <pinref part="R89" gate="G$1" pin="P$2"/>
 </segment>
 <segment>
-<wire x1="137.16" y1="208.28" x2="144.78" y2="208.28" width="0.1524" layer="91"/>
-<wire x1="144.78" y1="208.28" x2="144.78" y2="215.9" width="0.1524" layer="91"/>
+<wire x1="137.16" y1="200.66" x2="144.78" y2="200.66" width="0.1524" layer="91"/>
+<wire x1="144.78" y1="200.66" x2="144.78" y2="208.28" width="0.1524" layer="91"/>
 <pinref part="SUPPLY134" gate="G$1" pin="VDD"/>
 <pinref part="R94" gate="G$1" pin="P$1"/>
 </segment>
 </net>
 <net name="N$2" class="0">
 <segment>
-<wire x1="45.72" y1="208.28" x2="60.96" y2="208.28" width="0.1524" layer="91"/>
-<wire x1="60.96" y1="208.28" x2="60.96" y2="203.2" width="0.1524" layer="91"/>
+<wire x1="45.72" y1="200.66" x2="60.96" y2="200.66" width="0.1524" layer="91"/>
+<wire x1="60.96" y1="200.66" x2="60.96" y2="195.58" width="0.1524" layer="91"/>
 <pinref part="R39" gate="G$1" pin="P$1"/>
 <pinref part="Q3" gate="G$1" pin="C"/>
 </segment>
 </net>
 <net name="N$26" class="0">
 <segment>
-<wire x1="66.04" y1="198.12" x2="68.58" y2="198.12" width="0.1524" layer="91"/>
-<wire x1="68.58" y1="198.12" x2="68.58" y2="208.28" width="0.1524" layer="91"/>
-<wire x1="68.58" y1="208.28" x2="76.2" y2="208.28" width="0.1524" layer="91"/>
-<wire x1="76.2" y1="205.74" x2="76.2" y2="208.28" width="0.1524" layer="91"/>
-<wire x1="76.2" y1="208.28" x2="96.52" y2="208.28" width="0.1524" layer="91"/>
-<wire x1="96.52" y1="208.28" x2="106.68" y2="208.28" width="0.1524" layer="91"/>
-<wire x1="96.52" y1="203.2" x2="96.52" y2="208.28" width="0.1524" layer="91"/>
-<junction x="76.2" y="208.28"/>
-<junction x="96.52" y="208.28"/>
+<wire x1="66.04" y1="190.5" x2="68.58" y2="190.5" width="0.1524" layer="91"/>
+<wire x1="68.58" y1="190.5" x2="68.58" y2="200.66" width="0.1524" layer="91"/>
+<wire x1="68.58" y1="200.66" x2="76.2" y2="200.66" width="0.1524" layer="91"/>
+<wire x1="76.2" y1="198.12" x2="76.2" y2="200.66" width="0.1524" layer="91"/>
+<wire x1="76.2" y1="200.66" x2="96.52" y2="200.66" width="0.1524" layer="91"/>
+<wire x1="96.52" y1="200.66" x2="106.68" y2="200.66" width="0.1524" layer="91"/>
+<wire x1="96.52" y1="195.58" x2="96.52" y2="200.66" width="0.1524" layer="91"/>
+<junction x="76.2" y="200.66"/>
+<junction x="96.52" y="200.66"/>
 <pinref part="S1" gate="G$1" pin="1"/>
 <pinref part="R92" gate="G$1" pin="P$2"/>
 <pinref part="Q3" gate="G$1" pin="B"/>
@@ -79828,7 +79831,7 @@ When it's not powered, user can press the button and then plug it in, then it wi
 </net>
 <net name="N$28" class="0">
 <segment>
-<wire x1="116.84" y1="208.28" x2="129.54" y2="208.28" width="0.1524" layer="91"/>
+<wire x1="116.84" y1="200.66" x2="129.54" y2="200.66" width="0.1524" layer="91"/>
 <pinref part="S1" gate="G$1" pin="2"/>
 <pinref part="R94" gate="G$1" pin="P$2"/>
 </segment>
@@ -80154,14 +80157,24 @@ When it's not powered, user can press the button and then plug it in, then it wi
 </net>
 <net name="FSPI_CLK" class="0">
 <segment>
-<wire x1="38.1" y1="208.28" x2="30.48" y2="208.28" width="0.1524" layer="91"/>
-<label x="25.4" y="208.28" size="1.27" layer="95" rot="MR0" xref="yes"/>
-<wire x1="30.48" y1="208.28" x2="25.4" y2="208.28" width="0.1524" layer="91"/>
-<wire x1="33.02" y1="200.66" x2="30.48" y2="200.66" width="0.1524" layer="91"/>
-<wire x1="30.48" y1="200.66" x2="30.48" y2="208.28" width="0.1524" layer="91"/>
-<junction x="30.48" y="208.28"/>
+<wire x1="38.1" y1="200.66" x2="30.48" y2="200.66" width="0.1524" layer="91"/>
+<label x="25.4" y="200.66" size="1.27" layer="95" rot="MR0" xref="yes"/>
+<wire x1="30.48" y1="200.66" x2="25.4" y2="200.66" width="0.1524" layer="91"/>
+<wire x1="33.02" y1="193.04" x2="30.48" y2="193.04" width="0.1524" layer="91"/>
+<wire x1="30.48" y1="193.04" x2="30.48" y2="200.66" width="0.1524" layer="91"/>
+<junction x="30.48" y="200.66"/>
 <pinref part="TP19" gate="G$1" pin="1"/>
 <pinref part="R39" gate="G$1" pin="P$2"/>
+</segment>
+</net>
+<net name="N$126" class="0">
+<segment>
+<wire x1="17.78" y1="109.22" x2="154.94" y2="109.22" width="0.1524" layer="91"/>
+</segment>
+</net>
+<net name="N$129" class="0">
+<segment>
+<wire x1="17.78" y1="223.52" x2="154.94" y2="223.52" width="0.1524" layer="91"/>
 </segment>
 </net>
 </nets>

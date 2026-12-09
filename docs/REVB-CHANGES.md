@@ -100,7 +100,32 @@ colours:
 colours. The control nets keep their RevA names (`LED_*_R`, `LED_*_B`,
 `LED_*_Y`).
 
-## 6. Layout and labels
+## 6. SARADC input capacitors
+
+RevA left the 1 nF capacitors on all four SARADC inputs unfitted. Each input
+is driven through about 10 kΩ, so without a local capacitor the ADC's sampling
+capacitor drags the pin down on every conversion and readings come out low or
+noisy. RevB fits all four (C33, C37, C40, C131), as Rockchip's RK3566 hardware
+design guide asks. This is a BOM change only. The 10 µs time constant doesn't
+affect the buttons or the recovery check at boot.
+
+## 7. Ethernet switch straps
+
+Two of the RTL8363NB's green LED pins also set its configuration at power-up,
+through a 4.7 kΩ pull-up or pull-down (datasheet Table 8):
+
+| Pin | Strap | Setting | Fitted |
+|---|---|---|---|
+| 66 (P3LED0) | DISAUTOLOAD | Pulled up: EEPROM auto-load off (there's no EEPROM) | R231 |
+| 69 (P1LED0) | MID29 | Pulled down: MDIO PHY ID 0, which the device tree expects | R19 |
+
+These are the same settings as RevA and our 4K board. When the green LEDs were
+swapped for RevB, the strap resistors moved with the LED nets, so RevB fits
+R19 and R231 and leaves R224 and R225 off. The first version of these files we
+published had that backwards (both straps inverted), so if you downloaded the
+BOM before 2026-12-09, grab it again.
+
+## 8. Layout and labels
 
 - **VDD_GPU spacing:** the parts around the VDD_GPU regulator output (L34, C137,
   C139, C145) moved apart. On the RevA unit a solder bridge there shorted the

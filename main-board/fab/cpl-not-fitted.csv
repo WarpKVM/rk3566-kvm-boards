@@ -4,10 +4,6 @@ C5,NC/18pF 50V,Bottom,NC/ in value,3.13,42.94,180
 C6,NC/1pF 50V,Top,NC/ in value,6.02,44.17,90
 C12,NC/1pF 50V,Top,NC/ in value,7.77,44.21,45
 C16,NC/8.2pF 50V,Top,NC/ in value,52.50,26.00,0
-C33,NC/1nF 25V,Top,NC/ in value,25.42,25.02,270
-C37,NC/1nF 25V,Top,NC/ in value,24.75,26.93,90
-C40,NC/1nF 25V,Top,NC/ in value,24.15,24.84,180
-C131,NC/1nF 25V,Top,NC/ in value,23.38,25.13,270
 C174,NC/22pF 50V,Top,NC/ in value,50.50,47.75,180
 C175,NC/22pF 50V,Top,NC/ in value,52.63,47.75,0
 C192,NC/10pF 50V,Bottom,NC/ in value,57.38,13.00,270
@@ -37,7 +33,6 @@ R1,NC/22Ω 5%,Bottom,NC/ in value,15.25,37.75,270
 R2,NC/10kΩ 5%,Bottom,NC/ in value,15.25,36.75,270
 R6,NC/1M 5%,Top,NC/ in value,61.13,20.00,180
 R9,NC/0Ω 1%,Bottom,NC/ in value,0.81,39.13,270
-R19,NC/4.7kΩ 1%,Bottom,NC/ in value,56.88,25.63,270
 R27,NC/0Ω 5%,Top,NC/ in value,60.63,10.50,90
 R29,NC/10kΩ 5%,Top,NC/ in value,15.60,30.96,225
 R31,NC/10K 5%,Top,NC/ in value,15.02,31.61,45
@@ -62,8 +57,9 @@ R187,NC/10K 5%,Bottom,NC/ in value,11.88,40.75,270
 R188,NC/10K 5%,Bottom,NC/ in value,12.75,40.75,90
 R197,NC/0R 5%,Top,NC/ in value,16.88,33.13,180
 R198,NC/4.7K 5%,Top,NC/ in value,58.75,31.63,90
+R224,NC/4.7kΩ 1%,Bottom,NC/ in value,59.63,25.63,270
+R225,NC/4.7kΩ 1%,Bottom,NC/ in value,56.88,23.50,270
 R227,NC/4.7kΩ 1%,Bottom,NC/ in value,62.38,23.50,270
-R231,NC/4.7kΩ 1%,Bottom,NC/ in value,59.63,23.50,270
 TP1,TESTPOINT_0.6MM,Top,TEST_POINT in footprint,23.25,22.59,180
 TP2,TEST_POINT_1MM_0.5MM,Top,TEST_POINT in footprint,42.73,19.60,270
 TP3,TEST_POINT_1MM,Top,TEST_POINT in footprint,50.63,22.63,180

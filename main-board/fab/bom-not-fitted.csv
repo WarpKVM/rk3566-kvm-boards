@@ -4,10 +4,6 @@ C5,"NC/18pF 50V",CAP_0402,C1549,,,,NC/ in value
 C6,"NC/1pF 50V",CAP_0201,,,,Yes,NC/ in value
 C12,"NC/1pF 50V",CAP_0201,,,,Yes,NC/ in value
 C16,"NC/8.2pF 50V",CAP_0201,C67499,,,Yes,NC/ in value
-C33,"NC/1nF 25V",CAP_0201,,,,,NC/ in value
-C37,"NC/1nF 25V",CAP_0201,,,,,NC/ in value
-C40,"NC/1nF 25V",CAP_0201,,,,,NC/ in value
-C131,"NC/1nF 25V",CAP_0201,,,,,NC/ in value
 C174,"NC/22pF 50V",CAP_0402,C1555,,,,NC/ in value
 C175,"NC/22pF 50V",CAP_0402,C1555,,,,NC/ in value
 C192,"NC/10pF 50V",CAP_0201,,,,,NC/ in value
@@ -37,7 +33,6 @@ R1,"NC/22Ω 5%",RES_0201,,,,,NC/ in value
 R2,"NC/10kΩ 5%",RES_0201,C138117,,,,NC/ in value
 R6,"NC/1M 5%",0201_RESISTOR,,,,,NC/ in value
 R9,"NC/0Ω 1%",RES_0402,C17168,,,,NC/ in value
-R19,"NC/4.7kΩ 1%",RES_0402,,,,,NC/ in value
 R27,"NC/0Ω 5%",RES_0201,,,,,NC/ in value
 R29,"NC/10kΩ 5%",RES_0201,C138117,,,,NC/ in value
 R31,"NC/10K 5%",0201_RESISTOR,,,,,NC/ in value
@@ -62,8 +57,9 @@ R187,"NC/10K 5%",0201_RESISTOR,,,,,NC/ in value
 R188,"NC/10K 5%",0201_RESISTOR,,,,,NC/ in value
 R197,"NC/0R 5%",0201_RESISTOR,,,,,NC/ in value
 R198,"NC/4.7K 5%",0201_RESISTOR,,,,,NC/ in value
+R224,"NC/4.7kΩ 1%",RES_0402,,,,,NC/ in value
+R225,"NC/4.7kΩ 1%",RES_0402,,,,,NC/ in value
 R227,"NC/4.7kΩ 1%",RES_0402,,,,,NC/ in value
-R231,"NC/4.7kΩ 1%",RES_0402,,,,,NC/ in value
 TP1,"TESTPOINT_0.6MM",TEST_POINT_0.6MM,,,,,TEST_POINT in footprint
 TP2,"TEST_POINT_1MM_0.5MM",TEST_POINT_0.5MM,,,,,TEST_POINT in footprint
 TP3,"TEST_POINT_1MM",TEST_POINT_1MM,,,,,TEST_POINT in footprint

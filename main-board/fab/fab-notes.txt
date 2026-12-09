@@ -1,6 +1,6 @@
 RK3566 KVM main board RevB: fabrication info
 ============================================
-Board:        RK3566 KVM main board RevB (design v22, 2026-12-08)
+Board:        RK3566 KVM main board RevB (design v27, 2026-12-09)
 Size:         83.0 x 49.7 mm
 Layers:       8
 Thickness:    1.64 mm +/-10% finished (nominal 1.636 mm before soldermask)
